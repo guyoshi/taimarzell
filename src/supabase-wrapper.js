@@ -17,7 +17,12 @@ const edgeBucket={
   async get(key){
     const response=await fetch(storageUrl()+"/"+bucketName+"/"+objectPath(key),{headers:{apikey:serviceKey(),Authorization:"Bearer "+serviceKey()}});
     if(response.status===404)return null;
-    if(!response.ok)throw Error("Falha ao ler arquivo: "+response.status);
+    if(!response.ok){
+      const detail=(await response.text()).slice(0,400);
+      // Supabase Storage can respond with HTTP 400 and a not_found body for an absent object.
+      if(response.status===400&&/not.?found|NoSuchKey|does not exist/i.test(detail))return null;
+      throw Error("Falha ao ler arquivo: "+response.status+" "+detail);
+    }
     const bytes=await response.arrayBuffer();
     return {body:bytes,json:async()=>JSON.parse(new TextDecoder().decode(bytes))};
   },
