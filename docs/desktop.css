@@ -6,3 +6,21 @@ body{background:var(--bg)}.site-shell{background:radial-gradient(circle at 50% -
 @media(max-width:899px){.nav-settings{display:none}.dashboard-right{margin-top:22px}.site-shell{padding-bottom:118px}.settings-link{right:0;top:8px}.brand-header{padding-top:58px}.catalog-grid,.client-grid,.report-grid,.settings-grid{grid-template-columns:1fr}.reading-tile{margin:10px 0}.page-title{align-items:flex-start}.page-title>div{flex-wrap:wrap}.recent-list{display:grid}.client-profile{display:block}.client-profile button{margin-top:10px}}
 @media(max-width:390px){.brand-header h1{font-size:3.1rem}.settings-link{font-size:.73rem;padding:5px 9px}.page-title{display:block}.page-title>button,.page-title>div{margin:10px 0}.form-two{grid-template-columns:1fr!important}.recent-card .status{max-width:84px;white-space:normal;text-align:center}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Catálogo: ações compactas, com alvos acessíveis no celular. */
+.reading-icon{display:inline-flex!important;align-items:center;justify-content:center;min-width:42px;min-height:42px;padding:8px!important;cursor:pointer}
+.reading-icon svg{width:21px;height:21px;flex:none}
+.reading-icon:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.reading-tile .reading-cover{width:88px;flex:0 0 88px;display:grid;align-content:start;gap:7px}
+.reading-cover img{width:88px;height:132px;object-fit:cover;border:1px solid var(--gold);border-radius:6px;display:block}
+.reading-cover .cover-actions{display:flex;gap:4px;flex-wrap:wrap}
+.reading-cover .cover-actions .reading-icon{min-width:40px;padding:5px!important;border:1px solid var(--gold);border-radius:9px;background:var(--surface-deep);color:white}
+.reading-tile .reading-content{min-width:0;flex:1}
+.reading-tile details{margin-top:9px;font-size:.88rem;line-height:1.45}
+.reading-tile details summary{cursor:pointer;font-weight:700}
+.reading-tile details ul{padding-left:18px;margin:6px 0 10px}
+.reading-tile details p{max-height:none;overflow:visible}
+.catalog-section-title{grid-column:1/-1;font:400 1.35rem Georgia,serif;margin:12px 0 0;color:var(--cream)}
+#catalog-import-status{font-size:.85rem;min-height:1.2em;margin:8px 0;color:var(--cream)}
+#catalog-import-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+@media(max-width:500px){.reading-tile{padding:12px;gap:10px}.reading-tile h3{font-size:1.2rem}.reading-tile .reading-cover{width:75px;flex-basis:75px}.reading-cover img{width:75px;height:112px}.reading-cover .cover-actions .reading-icon{min-width:34px;min-height:40px}}

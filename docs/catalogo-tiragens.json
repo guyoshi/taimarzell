@@ -1,0 +1,972 @@
+{
+  "versao": 1,
+  "moedas": [
+    "BRL",
+    "EUR"
+  ],
+  "regras_gerais": [
+    "🎙️ Resposta em áudio, de forma objetiva, com foto das cartas tiradas.",
+    "⏱️ Prazo padrão: até 2 a 3 dias úteis.",
+    "⚡ Atendimento no mesmo dia: disponível mediante pagamento da consulta + taxa de urgência (dobro do valor da consulta escolhida).",
+    "💳 Em caso de desistência, não há reembolso.",
+    "🔒 São tendências com base na energia do momento, não sentenças definitivas.",
+    "🚫 Não atendo tarólogas/cartomantes ou quem faz trabalhos espirituais."
+  ],
+  "orientacao_autoconhecimento": "As leituras são instrumentos de reflexão e não substituem acompanhamento psicológico. As cartas não comprovam intenções, traição, manipulação ou abuso. Diante de risco ou violência, priorize a segurança e busque apoio especializado.",
+  "nota_precos": "Os preços das 32 novas tiragens são sugestões, sujeitos à aprovação.",
+  "tiragens": [
+    {
+      "id": 1,
+      "categoria": "Amor • Panorama e perguntas rápidas",
+      "nome": "Panorama Amoroso",
+      "valor_brl": 180,
+      "valor_eur": 30,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Principais movimentos amorosos do mês",
+        "Decisões importantes que podem surgir",
+        "Possíveis encontros ou reviravoltas",
+        "Conselho geral pra aproveitar o período"
+      ],
+      "descricao": "Um panorama geral, sem foco em uma pessoa específica: o que tende a se mover na sua vida amorosa no próximo mês: encontros, decisões importantes, mudanças, reviravoltas.",
+      "indicacoes": [
+        "Não tem uma pergunta específica, mas quer se planejar emocionalmente pro mês que vem",
+        "Está numa fase de transição amorosa (fim de relação, começo de algo novo, indecisão) e quer um panorama mais amplo",
+        "Gosta de acompanhar sua energia mês a mês, como um “check-up” amoroso"
+      ]
+    },
+    {
+      "id": 2,
+      "categoria": "Amor • Panorama e perguntas rápidas",
+      "nome": "Perguntas Rápidas",
+      "valor_brl": 55,
+      "valor_eur": 9,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Até duas perguntas objetivas sobre amor, escolhidas pela cliente (não há perguntas fixas)."
+      ],
+      "descricao": "Você escolhe até duas perguntas objetivas sobre amor, e recebe a resposta direta, sem enrolação.",
+      "indicacoes": [
+        "Só quer saber algo pontual, tipo “ele(a) vai me chamar essa semana?” ou “essa pessoa pensa em mim?”",
+        "Já sabe exatamente o que quer perguntar e não precisa de uma leitura completa sobre a relação",
+        "Quer conhecer meu trabalho antes de pedir uma consulta maior"
+      ]
+    },
+    {
+      "id": 3,
+      "categoria": "Amor • Início e novas conexões",
+      "nome": "Novo Amor Está Chegando",
+      "valor_brl": 140,
+      "valor_eur": 23,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Qual a energia e o jeito de ser dessa pessoa (personalidade, não aparência)",
+        "Em que contexto vocês podem se conhecer: por acaso, por indicação de alguém, num ambiente que já faz parte da sua rotina (trabalho, academia, grupo de amigos) ou em algo novo que você ainda não frequenta",
+        "Que tipo de conexão vocês vão construir",
+        "O que essa pessoa vai trazer de diferente pra sua vida",
+        "O que você precisa resolver em si antes dela chegar",
+        "Conselho pra se preparar pra essa chegada"
+      ],
+      "descricao": "Pra quem está de coração aberto pra uma pessoa nova. Vejo características dessa pessoa, como vocês provavelmente vão se conhecer, e uma estimativa de tempo até isso acontecer.",
+      "indicacoes": [
+        "Está solteira(o) e curiosa(o) sobre quem vem por aí",
+        "Quer se preparar emocionalmente pra uma nova fase amorosa"
+      ]
+    },
+    {
+      "id": 4,
+      "categoria": "Amor • Início e novas conexões",
+      "nome": "Conhecendo o Crush",
+      "valor_brl": 95,
+      "valor_eur": 16,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Qual é a energia de vocês?",
+        "O que você deve saber sobre essa pessoa?",
+        "Quais são as reais intenções dele com você?",
+        "O que pode fortalecer a relação?",
+        "O que pode atrapalhar a relação?",
+        "Possível futuro da relação"
+      ],
+      "descricao": "Leitura focada numa conexão que ainda está no início: ficante, crush, alguém que você conheceu recentemente. Eu vejo compatibilidade, intenção da outra pessoa e pra onde essa conexão tende a caminhar.",
+      "indicacoes": [
+        "Está ficando com alguém e quer saber se rola algo mais sério",
+        "Conheceu uma pessoa há pouco tempo e sente uma conexão, mas não sabe se é mútua",
+        "Está em dúvida se essa pessoa é de confiança ou só está enrolando"
+      ]
+    },
+    {
+      "id": 5,
+      "categoria": "Amor • Relação atual e intimidade",
+      "nome": "Desejo, Intimidade e Conexão",
+      "valor_brl": 150,
+      "valor_eur": 25,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "O que essa pessoa sente durante a intimidade com você",
+        "Se ela pensa em você depois desses momentos",
+        "Se existe algo que ela sente mas não teve coragem de dizer",
+        "Se é apenas desejo físico ou tem sentimento envolvido",
+        "Se vocês terão novos momentos assim no futuro"
+      ],
+      "descricao": "Consulta voltada pro lado íntimo da relação: o que essa pessoa sente e pensa nos momentos de intimidade com você, se ela pensa em você depois, e coisas que ela sente mas ainda não teve coragem de te dizer.",
+      "indicacoes": [
+        "Quer entender melhor a conexão física e emocional que existe entre vocês",
+        "Sente que existe uma tensão ou desejo não resolvido entre vocês dois",
+        "Quer saber se, pra essa pessoa, é só atração física ou se tem sentimento por trás"
+      ]
+    },
+    {
+      "id": 6,
+      "categoria": "Amor • Relação atual e intimidade",
+      "nome": "Energia Profunda do Casal",
+      "valor_brl": 170,
+      "valor_eur": 28,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Conexão emocional/espiritual entre vocês",
+        "Como está a comunicação do casal",
+        "Intenções reais de cada lado",
+        "O que está atrapalhando o casal",
+        "Futuro da relação",
+        "Conselho pra fortalecer o vínculo"
+      ],
+      "descricao": "A consulta mais completa pra quem já está numa relação estabelecida. Vai além do “está bem ou mal”: entra em conexão emocional, comunicação, intenções reais de cada lado, o que está atrapalhando o casal e pra onde a relação está indo.",
+      "indicacoes": [
+        "Está numa relação séria (namoro, casamento, união) e quer um olhar mais profundo, não só uma resposta rápida",
+        "Sente que existe um padrão de briga ou desentendimento que se repete e quer entender a raiz",
+        "Quer saber o que fazer pra fortalecer a relação, não só “se vai dar certo”"
+      ]
+    },
+    {
+      "id": 7,
+      "categoria": "Amor • Relação atual e intimidade",
+      "nome": "Raio-X da Relação",
+      "valor_brl": 110,
+      "valor_eur": 18,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Como está a relação nesse momento",
+        "O que o(a) parceiro(a) está sentindo",
+        "O que você está sentindo",
+        "Pontos fortes da relação",
+        "O que está gerando desgaste ou travando",
+        "O que está oculto e não foi dito",
+        "Conselho prático pra seguir"
+      ],
+      "descricao": "Uma leitura completa sobre o estado atual do seu relacionamento: não é um simples sim ou não, é um raio-x da relação inteira: sentimentos dos dois lados, pontos fortes, o que está travando, o que está por trás dos comportamentos e um conselho pra seguir.",
+      "indicacoes": [
+        "Está numa relação e sente que “tem algo estranho no ar”, mas não sabe nomear o quê",
+        "Quer entender se os dois estão na mesma página",
+        "A relação mudou recentemente e você quer entender o motivo antes de tomar qualquer atitude"
+      ]
+    },
+    {
+      "id": 8,
+      "categoria": "Amor • Afastamento e decisões",
+      "nome": "Vai Deixar Quem Está Com Ele(a)?",
+      "valor_brl": 150,
+      "valor_eur": 25,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Se essa pessoa pretende romper o outro vínculo",
+        "Se existe chance real de ela voltar/ficar com você",
+        "Por que ela se afastou ou ficou em cima do muro",
+        "Conselho sobre como agir nessa situação"
+      ],
+      "descricao": "Pra situações de rivalidade ou triângulo amoroso, quando essa pessoa está (ou pode estar) envolvida com outra além de você. Vejo se ela tende a deixar esse outro vínculo, se existe chance de ela voltar pra você, e o motivo real do afastamento.",
+      "indicacoes": [
+        "Está numa situação onde existe uma “terceira pessoa” envolvida (seja um ex, um affair ou outro relacionamento)",
+        "Quer entender se essa pessoa vai romper o outro vínculo pra ficar com você",
+        "Precisa entender por que a pessoa se afastou ou ficou em cima do muro"
+      ]
+    },
+    {
+      "id": 9,
+      "categoria": "Amor • Afastamento e decisões",
+      "nome": "Amor Atual OU Um Novo?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Se existe chance real de reatar com a pessoa do passado",
+        "Se existe uma pessoa nova a caminho",
+        "Qual das duas situações se concretiza primeiro",
+        "Onde vale mais a pena focar sua energia agora"
+      ],
+      "descricao": "Pra quando você está no meio de uma dúvida entre duas possibilidades: reatar com alguém do passado ou abrir espaço pra uma pessoa nova. Mostro qual dessas duas situações tende a se concretizar primeiro na sua vida.",
+      "indicacoes": [
+        "Ainda pensa em uma pessoa do passado, mas também está aberta(o) a conhecer alguém novo",
+        "Não sabe se deve “esperar” por alguém ou seguir em frente",
+        "Quer entender pra onde sua vida amorosa está realmente caminhando"
+      ]
+    },
+    {
+      "id": 10,
+      "categoria": "Amor • Afastamento e decisões",
+      "nome": "Chá de Sumissu?",
+      "valor_brl": 115,
+      "valor_eur": 19,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Por que essa pessoa se afastou/sumiu",
+        "O que ela está sentindo/pensando agora em relação a você",
+        "Se ela pretende voltar a dar sinal",
+        "Quais serão as próximas atitudes dela",
+        "Conselho sobre como agir nessa situação"
+      ],
+      "descricao": "Feita especificamente pra quando alguém te deixou sem resposta: sumiu, ficou frio(a), bloqueou ou parou de dar satisfação. Vejo o que essa pessoa está pensando/sentindo agora, e quais serão as próximas atitudes dela em relação a você.",
+      "indicacoes": [
+        "Mandou mensagem e não teve resposta (ou a resposta veio seca e sem explicação)",
+        "A pessoa te bloqueou ou sumiu sem dar um motivo claro",
+        "Quer saber se ela vai voltar a dar sinal ou se o silêncio vai continuar"
+      ]
+    },
+    {
+      "id": 11,
+      "categoria": "Amor • Afastamento e decisões",
+      "nome": "Sentimento Verdadeiro?",
+      "valor_brl": 130,
+      "valor_eur": 21,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "Se o sentimento dela(e) era/é verdadeiro",
+        "Motivo real do afastamento ou término",
+        "Se existe chance real de reconciliação",
+        "O que essa pessoa está sentindo/pensando agora",
+        "O que fazer nesse momento"
+      ],
+      "descricao": "Consulta voltada pra depois de um término. Vejo se o sentimento dessa pessoa por você era (e ainda é) verdadeiro, se existe chance real de reconciliação, e o que está acontecendo com ela nesse momento de afastamento.",
+      "indicacoes": [
+        "Terminou recentemente e ainda tem dúvida se o que vocês tinham era real",
+        "Quer saber se existe chance de reatar, mesmo com a pessoa distante ou fria agora",
+        "Está tentando entender se deve esperar por uma volta ou seguir em frente"
+      ]
+    },
+    {
+      "id": 12,
+      "categoria": "Amor • Afastamento e decisões",
+      "nome": "Insistir OU Desistir?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Catálogo atual",
+      "perguntas": [
+        "O que essa pessoa sente por você agora",
+        "Se existe motivo real pra insistir",
+        "O que tende a acontecer se você continuar tentando",
+        "O que tende a acontecer se você desistir",
+        "Conselho direto sobre o melhor caminho"
+      ],
+      "descricao": "Pra quando você está num impasse emocional: não sabe se continua tentando ou se solta de vez. Vejo o que essa pessoa realmente sente, se há chance real da relação evoluir, e te dou um conselho direto sobre o melhor caminho.",
+      "indicacoes": [
+        "Está numa relação (ou quase-relação) desgastante e não sabe se vale continuar lutando por ela",
+        "Já tentou várias vezes se aproximar e sente que está gastando energia à toa",
+        "Precisa de clareza pra parar de girar em torno da mesma dúvida"
+      ]
+    },
+    {
+      "id": 13,
+      "categoria": "Autoconhecimento • Identidade e amor-próprio",
+      "nome": "Amor-Próprio: O Que Preciso Reconhecer em Mim?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como você realmente se enxerga neste momento?",
+        "Quais qualidades e forças pessoais você ainda não reconhece?",
+        "O que pode estar prejudicando sua autoestima?",
+        "Em quais situações você costuma deixar de priorizar a si mesma?",
+        "O que precisa desenvolver para fortalecer sua relação consigo mesma?"
+      ],
+      "descricao": "Uma leitura para voltar a atenção para você. Descubra aspectos da sua personalidade que talvez estejam sendo deixados de lado, reconheça suas qualidades e compreenda o que precisa ser trabalhado para construir uma relação mais saudável consigo mesma.",
+      "indicacoes": [
+        "Está com a autoestima abalada.",
+        "Sente que perdeu sua identidade dentro de relacionamentos.",
+        "Tem dificuldade em reconhecer suas próprias qualidades.",
+        "Costuma depender da aprovação ou atenção de outras pessoas para se sentir valorizada."
+      ]
+    },
+    {
+      "id": 14,
+      "categoria": "Autoconhecimento • Identidade e amor-próprio",
+      "nome": "A Mulher que Você Está se Tornando",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Que fase de transformação pessoal você está vivendo?",
+        "Quais características suas precisam ser valorizadas?",
+        "O que você precisa deixar para trás para evoluir?",
+        "Quais atitudes podem estar impedindo seu crescimento pessoal?",
+        "Que direção pode favorecer a mulher que deseja se tornar?"
+      ],
+      "descricao": "Uma leitura dedicada ao seu desenvolvimento pessoal. Compreenda o momento que está vivendo, reconheça aquilo que precisa transformar e identifique quais aspectos de si mesma merecem mais atenção para construir uma nova fase da sua vida.",
+      "indicacoes": [
+        "Sente que está passando por mudanças internas.",
+        "Quer deixar para trás uma versão sua que já não representa quem deseja ser.",
+        "Está cansada de repetir comportamentos e escolhas.",
+        "Deseja se conhecer melhor e desenvolver sua melhor versão."
+      ]
+    },
+    {
+      "id": 15,
+      "categoria": "Autoconhecimento • Identidade e amor-próprio",
+      "nome": "Estou Me Perdendo Para Não Perder Alguém?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Quanto você tem mudado ou deixado de lado para manter alguém na sua vida?",
+        "Quais partes da sua identidade podem estar sendo negligenciadas?",
+        "O que você tem tolerado por medo de perder essa pessoa?",
+        "Como essa relação pode estar afetando sua autoestima e autonomia?",
+        "O que precisa recuperar ou transformar para voltar a priorizar a si mesma?"
+      ],
+      "descricao": "Uma leitura para mulheres que, muitas vezes, acabam colocando a relação acima da própria identidade. Investigue até que ponto você tem cedido, mudado seus comportamentos ou abandonado suas vontades para manter alguém por perto.",
+      "indicacoes": [
+        "Sente que deixou de ser quem era depois de entrar numa relação.",
+        "Mudou sua personalidade ou seus hábitos para agradar alguém.",
+        "Tem dificuldade em defender suas vontades.",
+        "Percebe que está colocando a felicidade de outra pessoa sempre à frente da sua."
+      ]
+    },
+    {
+      "id": 16,
+      "categoria": "Autoconhecimento • Identidade e amor-próprio",
+      "nome": "Quem Sou Eu Fora dos Meus Relacionamentos?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como está sua identidade individual neste momento?",
+        "Quais partes de si mesma você tem negligenciado?",
+        "O quanto sua felicidade depende da vida amorosa?",
+        "Quais interesses, desejos e características precisa resgatar?",
+        "Como pode fortalecer sua individualidade?"
+      ],
+      "descricao": "Uma leitura para mulheres que sentem que a vida amorosa ocupa tanto espaço que acabam esquecendo quem são individualmente.",
+      "indicacoes": [
+        "Sente que vive em função de relacionamentos.",
+        "Deixou hobbies, amizades ou objetivos pessoais de lado.",
+        "Não sabe mais o que deseja para si mesma.",
+        "Quer recuperar sua individualidade."
+      ]
+    },
+    {
+      "id": 17,
+      "categoria": "Autoconhecimento • Identidade e amor-próprio",
+      "nome": "Estou Sendo Fiel a Mim Mesma?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Suas escolhas atuais estão alinhadas com aquilo que realmente deseja?",
+        "Em quais situações você tem ignorado suas próprias vontades?",
+        "O que está fazendo apenas para corresponder às expectativas de outras pessoas?",
+        "Quais verdades sobre si mesma precisa reconhecer?",
+        "O que precisa mudar para viver de maneira mais coerente com quem você é?"
+      ],
+      "descricao": "Uma leitura para refletir sobre suas escolhas, comportamentos e a maneira como tem conduzido a própria vida.",
+      "indicacoes": [
+        "Sente que está vivendo para agradar outras pessoas.",
+        "Tem dificuldade em reconhecer suas próprias vontades.",
+        "Costuma se anular para evitar conflitos.",
+        "Sente que precisa mudar de direção, mas não sabe por onde começar."
+      ]
+    },
+    {
+      "id": 18,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "Padrões que se Repetem",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Quais padrões você costuma repetir nas suas relações amorosas?",
+        "Que tipo de pessoa você tende a atrair ou escolher?",
+        "Quais comportamentos seus podem contribuir para ciclos que se repetem?",
+        "O que você ainda não conseguiu reconhecer ou compreender sobre suas escolhas amorosas?",
+        "O que precisa mudar para romper esses padrões?"
+      ],
+      "descricao": "Uma leitura para olhar além das pessoas que passaram pela sua vida e compreender o que existe em comum entre essas histórias. Identifique comportamentos recorrentes, escolhas emocionais e situações que talvez estejam fazendo você reviver os mesmos ciclos.",
+      "indicacoes": [
+        "Percebe que sempre acaba vivendo histórias amorosas parecidas.",
+        "Costuma se envolver com homens que apresentam os mesmos comportamentos.",
+        "Sente que muda de relacionamento, mas os problemas continuam sendo os mesmos.",
+        "Quer entender por que certas situações se repetem na sua vida amorosa."
+      ]
+    },
+    {
+      "id": 19,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "O Que Eu Preciso Parar de Confundir com Amor?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "O que você costuma interpretar como demonstração de amor, mas pode não ser?",
+        "Você confunde intensidade emocional com conexão verdadeira?",
+        "Quais comportamentos acaba romantizando nas suas relações?",
+        "O que pode estar impedindo você de reconhecer um amor saudável?",
+        "O que precisa aprender a diferenciar para construir relações mais equilibradas?"
+      ],
+      "descricao": "Uma leitura para mulheres que desejam compreender melhor a diferença entre amor, apego, carência, dependência emocional e idealização. Identifique comportamentos que talvez esteja romantizando e perceba se aquilo que você procura nas relações realmente corresponde ao amor que deseja viver.",
+      "indicacoes": [
+        "Costuma confundir ciúmes com demonstração de amor.",
+        "Acredita que sofrer por alguém é sinal de amar muito.",
+        "Romantiza atitudes inconsistentes ou relações complicadas.",
+        "Tem dificuldade em reconhecer quando está recebendo menos do que merece."
+      ]
+    },
+    {
+      "id": 20,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "Por Que Me Envolvo com Homens Indisponíveis?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Que características você costuma procurar nas pessoas por quem se interessa?",
+        "O que pode fazer você se envolver com homens emocionalmente indisponíveis?",
+        "Quais necessidades ou expectativas podem influenciar essas escolhas?",
+        "O que faz você continuar investindo mesmo quando não existe reciprocidade suficiente?",
+        "O que precisa reconhecer para mudar esse padrão de escolha?"
+      ],
+      "descricao": "Uma leitura para investigar por que você pode acabar se envolvendo repetidamente com homens que não estão emocionalmente preparados ou disponíveis para construir uma relação. Compreenda suas escolhas, expectativas e comportamentos diante de pessoas que não conseguem oferecer a reciprocidade que procura.",
+      "indicacoes": [
+        "Costuma gostar de homens que não sabem o que querem.",
+        "Sempre acaba envolvida com alguém que não está disponível emocionalmente.",
+        "Sente que precisa conquistar a atenção e o interesse de alguém.",
+        "Investe muito em relações nas quais recebe pouco em troca."
+      ]
+    },
+    {
+      "id": 21,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "Estou Preparada Para um Amor Saudável?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como você se encontra emocionalmente para viver uma nova relação?",
+        "Quais experiências passadas ainda podem influenciar suas escolhas?",
+        "Quais comportamentos precisam ser trabalhados antes de construir uma nova relação?",
+        "O que você realmente procura e precisa num relacionamento?",
+        "O que pode ajudar você a se preparar para viver uma relação mais saudável?"
+      ],
+      "descricao": "Uma leitura voltada para compreender seu momento emocional e sua disponibilidade para construir uma nova história. Identifique questões que ainda precisam de atenção, reconheça suas necessidades e compreenda o que pode favorecer relações mais maduras e recíprocas.",
+      "indicacoes": [
+        "Está solteira e deseja voltar a conhecer alguém.",
+        "Saiu de um relacionamento e não sabe se está pronta para outro.",
+        "Tem medo de repetir os erros do passado.",
+        "Deseja construir uma relação diferente das que já viveu."
+      ]
+    },
+    {
+      "id": 22,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "O Que Me Impede de Ser Feliz no Amor?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Quais fatores internos podem estar dificultando sua vida amorosa?",
+        "Quais expectativas podem estar influenciando negativamente suas escolhas?",
+        "Que comportamentos seus merecem mais atenção?",
+        "O que você precisa deixar de carregar das experiências anteriores?",
+        "Qual mudança de postura pode favorecer sua vida amorosa?"
+      ],
+      "descricao": "Uma leitura para investigar os obstáculos emocionais e comportamentais que podem estar dificultando a construção de uma vida amorosa satisfatória. Compreenda o que precisa ser reconhecido, trabalhado ou transformado para deixar de viver relações que não correspondem ao que deseja.",
+      "indicacoes": [
+        "Sente que nunca consegue viver uma relação verdadeiramente feliz.",
+        "Percebe que sempre encontra dificuldades quando começa a gostar de alguém.",
+        "Está cansada de repetir histórias amorosas frustrantes.",
+        "Deseja compreender o que pode mudar em si e nas suas escolhas."
+      ]
+    },
+    {
+      "id": 23,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "O Que Eu Realmente Preciso em um Relacionamento?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Quais são suas necessidades emocionais mais importantes numa relação?",
+        "O que você costuma procurar num homem e o que realmente precisa?",
+        "Quais características e comportamentos são essenciais para você?",
+        "O que não deveria mais aceitar ou negociar numa relação?",
+        "Como pode alinhar suas escolhas amorosas com aquilo que realmente deseja viver?"
+      ],
+      "descricao": "Uma leitura para mulheres que desejam compreender melhor suas necessidades afetivas e deixar de escolher relacionamentos apenas pela atração ou pelo envolvimento emocional. Descubra o que realmente importa para você e quais aspectos devem ser valorizados na construção de uma relação.",
+      "indicacoes": [
+        "Não sabe exatamente o que procura num relacionamento.",
+        "Costuma se envolver antes de perceber se existe compatibilidade.",
+        "Tem dificuldade em identificar suas próprias necessidades.",
+        "Deseja estabelecer critérios mais claros para suas escolhas amorosas."
+      ]
+    },
+    {
+      "id": 24,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "Estou Escolhendo ou Apenas Aceitando o Que Aparece?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Você escolhe seus relacionamentos de acordo com suas necessidades ou pelo medo de ficar sozinha?",
+        "Quais critérios utiliza para decidir se alguém merece fazer parte da sua vida?",
+        "O que costuma fazer você ignorar incompatibilidades?",
+        "Quais características deveria valorizar mais nas suas escolhas?",
+        "O que precisa mudar para assumir uma postura mais consciente na vida amorosa?"
+      ],
+      "descricao": "Uma leitura para compreender como você escolhe as pessoas com quem se envolve e se suas decisões estão alinhadas com aquilo que realmente deseja viver.",
+      "indicacoes": [
+        "Costuma aceitar qualquer oportunidade de relacionamento.",
+        "Tem dificuldade em reconhecer incompatibilidades.",
+        "Insiste em pessoas que não correspondem às suas expectativas.",
+        "Deseja ser mais criteriosa nas suas escolhas amorosas."
+      ]
+    },
+    {
+      "id": 25,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "Por Que Me Saboto Quando Algo Dá Certo?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Quais comportamentos seus podem estar sabotando suas oportunidades amorosas?",
+        "O que pode despertar medo ou resistência quando alguém demonstra interesse verdadeiro?",
+        "Quais inseguranças influenciam suas atitudes?",
+        "Por que pode acabar afastando pessoas ou situações que deseja viver?",
+        "O que precisa reconhecer para desenvolver comportamentos mais saudáveis?"
+      ],
+      "descricao": "Uma leitura para compreender por que, em determinadas situações, você acaba dificultando algo que gostaria que desse certo. Investigue inseguranças, mecanismos de defesa e comportamentos que podem estar interferindo na sua vida amorosa.",
+      "indicacoes": [
+        "Costuma afastar pessoas quando começa a gostar delas.",
+        "Encontra defeitos em alguém assim que a relação começa a evoluir.",
+        "Tem dificuldade em aceitar que alguém goste verdadeiramente de você.",
+        "Percebe que acaba estragando oportunidades que gostaria de viver."
+      ]
+    },
+    {
+      "id": 26,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "Estou Presa à Expectativa ou à Realidade Dessa Pessoa?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como você realmente enxerga essa pessoa?",
+        "O quanto suas expectativas podem estar influenciando a maneira como a interpreta?",
+        "Quais atitudes concretas dessa pessoa você pode estar ignorando?",
+        "Você está envolvida com quem ela demonstra ser ou com quem gostaria que ela fosse?",
+        "O que precisa reconhecer para enxergar essa relação com mais clareza?"
+      ],
+      "descricao": "Uma leitura para mulheres que se encontram emocionalmente envolvidas com alguém e sentem dificuldade em separar aquilo que realmente acontece daquilo que gostariam que acontecesse. Uma oportunidade para confrontar expectativas, idealizações e comportamentos reais.",
+      "indicacoes": [
+        "Está apaixonada pelo potencial de alguém.",
+        "Sempre acredita que a pessoa vai mudar.",
+        "Encontra justificativas para atitudes que não correspondem às suas expectativas.",
+        "Sente que está mais envolvida com a possibilidade de um futuro do que com a realidade atual."
+      ]
+    },
+    {
+      "id": 27,
+      "categoria": "Autoconhecimento • Padrões e escolhas",
+      "nome": "Estou Repetindo a História das Mulheres da Minha Família?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Quais referências familiares podem ter influenciado sua maneira de compreender o amor?",
+        "Que comportamentos ou crenças sobre relacionamentos você pode ter aprendido ao longo da vida?",
+        "Existem padrões familiares que você reconhece nas suas próprias escolhas?",
+        "O que você deseja manter e o que precisa fazer diferente?",
+        "Como pode construir uma história amorosa mais alinhada com aquilo que deseja viver?"
+      ],
+      "descricao": "Uma leitura para investigar como as experiências familiares, os exemplos recebidos e as crenças aprendidas podem influenciar sua maneira de amar e se relacionar. Reconheça possíveis padrões transmitidos entre gerações e reflita sobre quais deles deseja continuar ou transformar.",
+      "indicacoes": [
+        "Percebe semelhanças entre seus relacionamentos e os das mulheres da sua família.",
+        "Cresceu observando relações amorosas difíceis.",
+        "Tem medo de repetir a história da sua mãe ou de outras mulheres da família.",
+        "Deseja construir uma maneira diferente de viver o amor."
+      ]
+    },
+    {
+      "id": 28,
+      "categoria": "Autoconhecimento • Limites e relações saudáveis",
+      "nome": "Por Que Aceito Tão Pouco?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como você enxerga o seu próprio valor dentro de uma relação?",
+        "Por que pode acabar aceitando menos do que realmente deseja e merece?",
+        "Quais necessidades emocionais podem estar influenciando suas escolhas?",
+        "O que faz você permanecer em situações que não lhe fazem bem?",
+        "O que precisa reconhecer para começar a se posicionar de maneira diferente?"
+      ],
+      "descricao": "Uma leitura voltada para compreender por que, em determinadas situações, você acaba colocando as necessidades de outra pessoa acima das suas. Vamos investigar comportamentos, inseguranças e padrões que podem fazer você tolerar situações que não correspondem ao amor que deseja viver.",
+      "indicacoes": [
+        "Aceita migalhas de atenção e carinho.",
+        "Tem dificuldade em exigir reciprocidade.",
+        "Sempre encontra justificativas para comportamentos que a machucam.",
+        "Tem medo de perder alguém e acaba deixando suas próprias necessidades de lado."
+      ]
+    },
+    {
+      "id": 29,
+      "categoria": "Autoconhecimento • Limites e relações saudáveis",
+      "nome": "Sinais de Alerta: O Que Estou Ignorando?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Quais comportamentos dessa pessoa merecem sua atenção?",
+        "Que possíveis sinais de alerta vale observar na maneira como ele se relaciona com você?",
+        "Existe alguma diferença entre o que ele demonstra e o que realmente pratica?",
+        "O que você pode estar minimizando ou justificando nessa relação?",
+        "Qual postura seria mais saudável para você diante dessa situação?"
+      ],
+      "descricao": "Uma leitura para observar a relação com mais clareza e refletir sobre atitudes, incoerências e possíveis sinais de alerta, sem romantizar situações que merecem atenção. As cartas não comprovam intenções ou abuso.",
+      "indicacoes": [
+        "Está conhecendo alguém e ainda não sabe se pode confiar.",
+        "Percebe atitudes contraditórias e não sabe como interpretá-las.",
+        "Sente que alguma coisa não está certa, mas não consegue identificar o quê.",
+        "Costuma justificar comportamentos que a deixam desconfortável."
+      ]
+    },
+    {
+      "id": 30,
+      "categoria": "Autoconhecimento • Limites e relações saudáveis",
+      "nome": "Limites: Até Onde Você Está Disposta a Ir?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Você consegue reconhecer e respeitar os próprios limites?",
+        "Em quais situações costuma ultrapassar seus limites para agradar alguém?",
+        "O que dificulta dizer não ou se posicionar?",
+        "Como a falta de limites pode afetar suas relações?",
+        "O que precisa mudar para estabelecer relações mais equilibradas?"
+      ],
+      "descricao": "Uma leitura para compreender como você se posiciona diante das pessoas e até que ponto tem respeitado suas próprias necessidades. Reconheça onde precisa estabelecer limites e o que pode estar impedindo você de se colocar em primeiro lugar.",
+      "indicacoes": [
+        "Tem dificuldade em dizer não.",
+        "Tem medo de desagradar ou perder alguém ao se posicionar.",
+        "Costuma aceitar situações com as quais não concorda.",
+        "Sente que entrega muito e recebe pouco nas relações."
+      ]
+    },
+    {
+      "id": 31,
+      "categoria": "Autoconhecimento • Limites e relações saudáveis",
+      "nome": "Estou Sendo Amada ou Apenas Conveniente?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como você tem sido posicionada nessa relação?",
+        "Existe reciprocidade entre o que você oferece e recebe?",
+        "Quais comportamentos dessa pessoa merecem sua atenção?",
+        "Você pode estar aceitando uma relação nos termos e conveniências da outra pessoa?",
+        "O que precisa observar antes de continuar investindo emocionalmente?"
+      ],
+      "descricao": "Uma leitura para analisar a dinâmica de uma relação e compreender se existe equilíbrio, consideração e reciprocidade ou se você está ocupando um lugar que atende mais às necessidades da outra pessoa do que às suas.",
+      "indicacoes": [
+        "Ele procura você apenas quando precisa de alguma coisa.",
+        "Sente que está sempre disponível, mas não recebe a mesma atenção.",
+        "Percebe que a relação acontece somente quando é conveniente para ele.",
+        "Não sabe se está sendo realmente valorizada."
+      ]
+    },
+    {
+      "id": 32,
+      "categoria": "Autoconhecimento • Limites e relações saudáveis",
+      "nome": "Por Que Sempre Sou Eu Que Corro Atrás?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Por que você costuma assumir a iniciativa e a responsabilidade de manter o contato?",
+        "O que faz você continuar procurando alguém que demonstra pouca iniciativa?",
+        "Como reage quando não recebe a atenção que espera?",
+        "Você consegue reconhecer quando está investindo mais do que recebe?",
+        "O que precisa mudar na sua postura para buscar relações mais recíprocas?"
+      ],
+      "descricao": "Uma leitura para mulheres que sentem estar sempre fazendo o esforço necessário para manter alguém por perto. Compreenda seus comportamentos diante da falta de iniciativa e reconheça quando o investimento emocional deixa de ser equilibrado.",
+      "indicacoes": [
+        "É sempre quem manda a primeira mensagem.",
+        "Sente que precisa implorar por atenção.",
+        "Tem dificuldade em parar de procurar alguém.",
+        "Percebe que, se não tomar iniciativa, a relação simplesmente não acontece."
+      ]
+    },
+    {
+      "id": 33,
+      "categoria": "Autoconhecimento • Limites e relações saudáveis",
+      "nome": "Estou Vivendo uma Relação Emocionalmente Saudável?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como essa relação está afetando seu bem-estar emocional?",
+        "Existe equilíbrio entre respeito, atenção, liberdade e reciprocidade?",
+        "Quais comportamentos dentro dessa relação merecem atenção?",
+        "Você consegue expressar suas necessidades sem medo de represálias?",
+        "O que precisa considerar para decidir como deseja conduzir essa relação?"
+      ],
+      "descricao": "Uma leitura para observar a dinâmica do relacionamento e compreender como ele está afetando sua vida emocional. Analise comportamentos, limites, respeito e reciprocidade para identificar aspectos positivos e situações que precisam ser revistas.",
+      "indicacoes": [
+        "Não sabe se está vivendo uma relação saudável.",
+        "Sente que precisa medir constantemente suas palavras e atitudes.",
+        "Tem dificuldade em conversar sobre o que a incomoda.",
+        "Percebe que está emocionalmente desgastada dentro da relação."
+      ]
+    },
+    {
+      "id": 34,
+      "categoria": "Autoconhecimento • Limites e relações saudáveis",
+      "nome": "Por Que Me Sinto Responsável pelos Sentimentos dos Outros?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Por que você sente necessidade de agradar e evitar desagradar as pessoas?",
+        "Como reage quando alguém fica chateado com você?",
+        "O que faz você assumir responsabilidades emocionais que não são suas?",
+        "Como essa necessidade de agradar interfere nos seus limites pessoais?",
+        "O que precisa desenvolver para respeitar suas próprias necessidades sem se sentir culpada?"
+      ],
+      "descricao": "Uma leitura para compreender a necessidade constante de agradar, evitar conflitos e assumir a responsabilidade pelo bem-estar emocional das outras pessoas. Investigue como esse comportamento pode estar prejudicando sua individualidade e seus relacionamentos.",
+      "indicacoes": [
+        "Sente culpa quando diz não.",
+        "Tem medo de decepcionar as pessoas.",
+        "Coloca as necessidades dos outros sempre em primeiro lugar.",
+        "Acaba se responsabilizando até pelas reações e emoções alheias."
+      ]
+    },
+    {
+      "id": 35,
+      "categoria": "Autoconhecimento • Apego e reconstrução",
+      "nome": "Dependência Emocional ou Amor?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "O que mantém você emocionalmente ligada a essa pessoa?",
+        "O quanto o medo da perda influencia suas atitudes?",
+        "Você consegue distinguir o que sente da necessidade de ter essa pessoa por perto?",
+        "Quais comportamentos podem indicar uma ligação emocional desequilibrada?",
+        "O que precisa compreender para desenvolver mais autonomia emocional?"
+      ],
+      "descricao": "Uma leitura para refletir sobre os sentimentos que mantêm você ligada a alguém. Compreenda se suas escolhas estão sendo guiadas pelo amor, pelo medo da solidão, pela insegurança ou pela dificuldade de desapegar.",
+      "indicacoes": [
+        "Sente que não consegue se afastar de alguém, mesmo quando sofre.",
+        "Tem medo constante de ser abandonada.",
+        "Pensa excessivamente em uma pessoa e sente dificuldade em se concentrar em si mesma.",
+        "Confunde saudade, apego e necessidade emocional."
+      ]
+    },
+    {
+      "id": 36,
+      "categoria": "Autoconhecimento • Apego e reconstrução",
+      "nome": "Depois Dele: Como Me Reconstruir?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "O que essa experiência amorosa deixou emocionalmente em você?",
+        "Quais sentimentos ou situações você ainda precisa elaborar?",
+        "O que essa relação revelou sobre suas necessidades e escolhas?",
+        "O que precisa deixar para trás para seguir em frente?",
+        "Qual caminho pode ajudar você a recuperar sua autonomia e confiança?"
+      ],
+      "descricao": "Uma leitura para mulheres que estão tentando se reencontrar depois de uma experiência amorosa difícil. Mais do que olhar para quem ficou para trás, esta tiragem direciona a atenção para você, para o que viveu e para aquilo que precisa reconstruir dentro de si.",
+      "indicacoes": [
+        "Saiu recentemente de um relacionamento.",
+        "Ainda sente dificuldade em superar alguém.",
+        "Percebe que a experiência afetou sua autoestima.",
+        "Quer seguir em frente sem carregar os mesmos padrões para uma próxima relação."
+      ]
+    },
+    {
+      "id": 37,
+      "categoria": "Autoconhecimento • Apego e reconstrução",
+      "nome": "Por Que Tenho Medo de Ficar Sozinha?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como você se sente quando não tem alguém ao seu lado?",
+        "O que pode estar por trás do medo da solidão?",
+        "Como esse medo influencia suas escolhas amorosas?",
+        "O que faz você permanecer em situações que talvez já não queira viver?",
+        "O que precisa desenvolver para se sentir completa independentemente de um relacionamento?"
+      ],
+      "descricao": "Uma leitura para compreender a relação que você tem com a própria companhia e investigar como o medo de ficar sozinha pode influenciar suas decisões amorosas. Reflita sobre o que precisa trabalhar para não transformar a presença de alguém numa condição para se sentir feliz ou valorizada.",
+      "indicacoes": [
+        "Tem dificuldade em ficar solteira.",
+        "Costuma entrar rapidamente em novos relacionamentos.",
+        "Permanece com alguém por medo de recomeçar.",
+        "Sente que precisa ter uma pessoa ao seu lado para se sentir completa."
+      ]
+    },
+    {
+      "id": 38,
+      "categoria": "Autoconhecimento • Apego e reconstrução",
+      "nome": "Por Que Não Consigo Desapegar?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "O que ainda mantém você emocionalmente ligada a essa pessoa?",
+        "O que torna tão difícil aceitar o encerramento dessa história?",
+        "Você está presa à pessoa ou àquilo que imaginou viver com ela?",
+        "Quais sentimentos ou expectativas ainda precisa elaborar?",
+        "O que pode ajudar você a recuperar sua liberdade emocional?"
+      ],
+      "descricao": "Uma leitura para compreender os motivos pelos quais você continua emocionalmente ligada a alguém, mesmo quando sabe que precisa seguir em frente.",
+      "indicacoes": [
+        "Não consegue esquecer alguém.",
+        "Continua esperando uma pessoa que já não está presente.",
+        "Tem dificuldade em aceitar o fim de uma relação.",
+        "Sente que vive emocionalmente presa ao passado."
+      ]
+    },
+    {
+      "id": 39,
+      "categoria": "Autoconhecimento • Apego e reconstrução",
+      "nome": "Quais Feridas do Passado Ainda Influenciam Minha Vida Amorosa?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Quais experiências passadas ainda podem influenciar sua maneira de amar?",
+        "Como essas experiências afetam sua confiança e segurança emocional?",
+        "Quais medos ou comportamentos podem ter sido desenvolvidos a partir dessas vivências?",
+        "O que você ainda precisa reconhecer ou elaborar?",
+        "O que pode ajudar você a construir relações sem repetir antigas defesas emocionais?"
+      ],
+      "descricao": "Uma leitura para compreender como experiências anteriores podem continuar influenciando suas escolhas, reações e expectativas amorosas.",
+      "indicacoes": [
+        "Tem dificuldade em confiar novamente.",
+        "Carrega inseguranças de relacionamentos anteriores.",
+        "Percebe que reage às situações atuais como se estivesse revivendo o passado.",
+        "Deseja compreender melhor suas próprias reações emocionais."
+      ]
+    },
+    {
+      "id": 40,
+      "categoria": "Autoconhecimento • Segurança emocional e comunicação",
+      "nome": "Intuição ou Insegurança? O Que Estou Sentindo?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "O que está por trás dos sentimentos que você vem experimentando?",
+        "Quais situações estão despertando suas inseguranças?",
+        "Existe algum comportamento concreto que merece sua atenção?",
+        "Você pode estar interpretando situações atuais através de experiências passadas?",
+        "Como pode desenvolver mais clareza e confiança na própria percepção?"
+      ],
+      "descricao": "Uma leitura para mulheres que sentem que alguma coisa está incomodando, mas não conseguem entender se estão percebendo sinais importantes ou se estão sendo influenciadas por medos e experiências anteriores. Uma oportunidade para olhar para suas emoções e compreender melhor suas reações.",
+      "indicacoes": [
+        "Vive desconfiada dentro das relações.",
+        "Tem medo de ser enganada ou abandonada.",
+        "Não sabe se deve confiar no que sente.",
+        "Já passou por situações difíceis e sente que isso influencia suas relações atuais."
+      ]
+    },
+    {
+      "id": 41,
+      "categoria": "Autoconhecimento • Segurança emocional e comunicação",
+      "nome": "Por Que Tenho Tanto Medo de Não Ser Escolhida?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "De onde pode vir a necessidade de ser escolhida e validada por alguém?",
+        "Como o medo da rejeição influencia suas atitudes amorosas?",
+        "Você costuma competir por atenção ou tentar provar o seu valor?",
+        "O que faz você sentir que precisa ser suficientemente boa para alguém ficar?",
+        "O que precisa reconhecer para deixar de procurar validação nas outras pessoas?"
+      ],
+      "descricao": "Uma leitura para compreender a necessidade de aprovação e o medo de não ser suficiente para alguém.",
+      "indicacoes": [
+        "Sente necessidade constante de ser desejada.",
+        "Fica insegura quando um homem demonstra menos interesse.",
+        "Costuma se comparar com outras mulheres.",
+        "Sente que precisa provar que merece ser amada."
+      ]
+    },
+    {
+      "id": 42,
+      "categoria": "Autoconhecimento • Segurança emocional e comunicação",
+      "nome": "Por Que Tenho Dificuldade em Confiar nas Pessoas?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "O que pode estar por trás da sua dificuldade em confiar?",
+        "Como experiências anteriores influenciam sua confiança?",
+        "Você costuma desconfiar mesmo quando não existem motivos concretos?",
+        "Quais comportamentos podem estar prejudicando suas relações?",
+        "O que precisa desenvolver para construir relações com mais segurança?"
+      ],
+      "descricao": "Uma leitura para compreender as dificuldades relacionadas à confiança e como elas podem influenciar seus relacionamentos.",
+      "indicacoes": [
+        "Tem dificuldade em confiar num novo parceiro.",
+        "Vive esperando ser decepcionada.",
+        "Sente necessidade de controlar determinadas situações.",
+        "Tem medo de voltar a sofrer como sofreu anteriormente."
+      ]
+    },
+    {
+      "id": 43,
+      "categoria": "Autoconhecimento • Segurança emocional e comunicação",
+      "nome": "Por Que Tenho Ciúmes e Medo de Ser Trocada?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "O que pode estar por trás do seu ciúme e medo de perder alguém?",
+        "Quais inseguranças são despertadas quando existe outra mulher envolvida?",
+        "Como você costuma reagir quando sente que está perdendo a atenção de alguém?",
+        "Até que ponto o medo de ser substituída influencia seus comportamentos?",
+        "O que precisa trabalhar para desenvolver mais segurança emocional?"
+      ],
+      "descricao": "Uma leitura para compreender a origem dos ciúmes, das comparações e do medo de não ser suficiente. Identifique como essas emoções podem influenciar suas atitudes e suas relações.",
+      "indicacoes": [
+        "Sente ciúmes excessivos.",
+        "Tem medo de que seu parceiro se interesse por outra mulher.",
+        "Costuma se comparar com outras mulheres.",
+        "Precisa constantemente de provas de que é desejada e valorizada."
+      ]
+    },
+    {
+      "id": 44,
+      "categoria": "Autoconhecimento • Segurança emocional e comunicação",
+      "nome": "Por Que Tenho Dificuldade em Demonstrar o Que Sinto?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Nova • preço sugerido",
+      "perguntas": [
+        "Como você costuma lidar com seus próprios sentimentos?",
+        "O que dificulta expressar suas emoções e necessidades?",
+        "Quais medos podem surgir quando precisa demonstrar vulnerabilidade?",
+        "Como sua dificuldade de comunicação pode afetar seus relacionamentos?",
+        "O que precisa desenvolver para expressar seus sentimentos com mais segurança?"
+      ],
+      "descricao": "Uma leitura para compreender as barreiras emocionais que podem dificultar a comunicação e a demonstração de sentimentos. Investigue seus mecanismos de proteção e a maneira como se relaciona com a própria vulnerabilidade.",
+      "indicacoes": [
+        "Tem dificuldade em dizer que gosta de alguém.",
+        "Guarda sentimentos até chegar ao limite.",
+        "Evita conversas importantes por medo da reação da outra pessoa.",
+        "Costuma parecer indiferente mesmo quando está emocionalmente envolvida."
+      ]
+    }
+  ]
+}

@@ -15,10 +15,11 @@ await writeFile(resolve(out,"index.html"),html);
 let app=await readFile(resolve(root,"src","app.js"),"utf8");
 app=app.replaceAll("/api/",api+"/api/").replaceAll("/assets/",base+"/assets/").replaceAll("/sw.js",base+"/sw.js");
 app=app.replace('const response=await fetch(path,{cache:"no-store",...options});','const jwt=await window.TaiHostedAuth.token();const response=await fetch(path,{cache:"no-store",...options,headers:{...options.headers,Authorization:"Bearer "+jwt}});');
-app=app.replace('refresh().catch(e=>notice(e.message));','window.TaiHostedAuth.ready().then(refresh).catch(e=>notice(e.message));');
+app=app.replace('refresh().catch(e=>notice(e.message));','window.TaiHostedAuth.ready().then(async()=>{await refresh();await importCatalog()}).catch(e=>notice(e.message));');
 app=app.replace('if("serviceWorker" in navigator)navigator.serviceWorker.register("'+base+'/sw.js").catch(()=>{});','if("serviceWorker" in navigator)navigator.serviceWorker.register("'+base+'/sw.js").catch(()=>{});');
 await writeFile(resolve(out,"app.js"),app);
 await copyFile(resolve(root,"src","auth-hosted.js"),resolve(out,"auth-hosted.js"));
+await copyFile(resolve(root,"dist","catalogo-tiragens.json"),resolve(out,"catalogo-tiragens.json"));
 for(const name of ["styles.css","pink-theme.css","desktop.css"]){
   let css=await readFile(resolve(root,"src",name),"utf8");
   css=css.replaceAll("/assets/",base+"/assets/");
