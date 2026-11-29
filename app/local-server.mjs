@@ -24,15 +24,25 @@ export async function handleLocal(request){
 }
 const host=process.argv.includes("--lan")?"0.0.0.0":"127.0.0.1";
 const port=Number(process.env.TAI_PORT||8000);
-const password=process.env.TAI_LOCAL_PASSWORD||randomBytes(9).toString("base64url");
-const expected=Buffer.from("tai:"+password);
+async function localPin(){
+  if(process.env.TAI_LOCAL_PASSWORD)return process.env.TAI_LOCAL_PASSWORD;
+  const pinPath=path.join(dataRoot,"pin.txt");
+  try{return (await readFile(pinPath,"utf8")).trim()}catch(e){if(e.code!=="ENOENT")throw e}
+  await mkdir(dataRoot,{recursive:true});
+  const pin=String(randomBytes(4).readUInt32BE()%1_000_000).padStart(6,"0");
+  try{await writeFile(pinPath,pin,{flag:"wx"});return pin}
+  catch(e){if(e.code==="EEXIST")return (await readFile(pinPath,"utf8")).trim();throw e}
+}
+const password=await localPin();
+const expected=["tai","tainarasmorais17@gmail.com"].map(user=>Buffer.from(user+":"+password));
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   const server=http.createServer(async(req,res)=>{
     try{
       const authorization=req.headers.authorization||"";
       let supplied=Buffer.alloc(0);
       if(authorization.startsWith("Basic "))try{supplied=Buffer.from(authorization.slice(6),"base64")}catch{}
-      if(supplied.length!==expected.length||!timingSafeEqual(supplied,expected)){
+      if(!expected.some(valid=>supplied.length===valid.length&&timingSafeEqual(supplied,valid))){
+        console.log("Acesso recusado. Utilize tai e o PIN indicado abaixo.");
         res.writeHead(401,{"WWW-Authenticate":'Basic realm="Tai Marzell local"',"Cache-Control":"no-store"});res.end("Acesso privado");return;
       }
       const chunks=[];let size=0;
@@ -43,5 +53,5 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
       res.writeHead(response.status,outHeaders);res.end(Buffer.from(await response.arrayBuffer()));
     }catch(e){console.error(e);if(!res.headersSent)res.writeHead(500);res.end("Erro interno")}
   });
-  server.listen(port,host,()=>{console.log("Tai Marzell funcional em http://"+(host==="0.0.0.0"?"SEU-IP":host)+":"+port);console.log("Usuário: tai");console.log("Senha temporária: "+password);console.log("Dados salvos em "+dataRoot);console.log("Mantenha esta janela aberta. Ctrl+C encerra o servidor.")});
+  server.listen(port,host,()=>{console.log("Tai Marzell funcional em http://"+(host==="0.0.0.0"?"SEU-IP":host)+":"+port);console.log("Usuário: tai");console.log("PIN de 6 dígitos: "+password);console.log("Este PIN permanece igual nas próximas aberturas.");console.log("Dados salvos em "+dataRoot);console.log("Mantenha esta janela aberta. Ctrl+C encerra o servidor.")});
 }
