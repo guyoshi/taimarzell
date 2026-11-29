@@ -21,14 +21,14 @@ function oauthReturn(){
   const params=new URLSearchParams(location.hash.slice(1));
   if(!params.has("access_token")&&!params.has("error"))return "";
   history.replaceState(null,"",location.pathname+location.search);
-  if(params.has("error"))return params.get("error_description")||"N�o foi poss�vel entrar com o Google.";
+  if(params.has("error"))return params.get("error_description")||"Não foi possível entrar com o Google.";
   saveSession({access_token:params.get("access_token"),refresh_token:params.get("refresh_token"),expires_in:Number(params.get("expires_in"))||3600,token_type:params.get("token_type")});
   return "";
 }
 async function authCall(path,body){
   const response=await fetch(supabaseOrigin+"/auth/v1/"+path,{method:"POST",headers:credentials,body:JSON.stringify(body)});
   const result=await response.json();
-  if(!response.ok)throw Error(result.msg||result.message||result.error_description||"N�o foi poss�vel entrar.");
+  if(!response.ok)throw Error(result.msg||result.message||result.error_description||"Não foi possível entrar.");
   return result;
 }
 async function token(){
@@ -44,7 +44,7 @@ async function verifyAccess(jwt){
   const user=await response.json();
   if(!response.ok||!user.email_confirmed_at||allowedEmail&&user.email?.toLowerCase()!==allowedEmail)throw Error("Confirme o e-mail da Tai antes de entrar.");
   const check=await fetch(authBase+"/api/snapshot",{headers:{Authorization:"Bearer "+jwt}});
-  if(!check.ok)throw Error("Esta conta n�o tem acesso ao painel da Tai.");
+  if(!check.ok)throw Error("Esta conta não tem acesso ao painel da Tai.");
 }
 async function restore(){
   const oauthError=oauthReturn();
@@ -70,4 +70,3 @@ gate.querySelector("form").addEventListener("submit",async e=>{
 });
 window.TaiHostedAuth={ready:()=>readyPromise,token,base:authBase,logout(){clearSession();location.reload()}};
 restore();
-
