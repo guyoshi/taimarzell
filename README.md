@@ -1,6 +1,6 @@
 # Tai Marzell — estudo visual
 
-Prévia responsiva do painel privado de Tainara, inspirada na referência botânica verde e dourada. O seletor em **Configurações** compara `#FF007F` e `#E30B5D` como cores de destaque.
+Prévia responsiva do painel privado de Tainara, inspirada nas formas botânicas da referência. Toda a interface, incluindo as folhas, usa rosa e vinho, com creme e dourado nos detalhes. O tema padrão usa `#FF007F`; o alternativo usa `#E30B5D`.
 
 Os números, nomes e relatórios são ilustrativos. Os botões de criação indicam que o fluxo de dados ainda não está implementado; a única preferência guardada no navegador é o tema de cor. Não introduzir dados reais de clientes nesta prévia.
 
