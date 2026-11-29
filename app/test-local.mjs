@@ -9,7 +9,7 @@ const call=async(route,body)=>{
   if(response.status!==200)throw Error(await response.text());return response.json();
 };
 try{
-  const initial=await call("/api/snapshot");assert.equal(initial.categories.length,5);
+  const initial=await call("/api/snapshot");assert.equal(initial.categories.length,14);assert.equal(initial.readings.length,44);assert.equal(initial.readings.filter(r=>r.priceCents===2000&&r.priceBrlCents===12000).length,34);assert.equal(initial.readings.find(r=>r.id==="catalogo-tiragem-13").questions.length,5);assert.equal((await call("/api/snapshot")).readings.length,44);
   const reading=(await call("/api/action",{action:"save_reading",input:{name:"Três cartas",price:25}})).result;
   const client=(await call("/api/action",{action:"save_client",input:{name:"Cliente teste"}})).result;
   const session=(await call("/api/action",{action:"add_session",input:{clientId:client.id,readingId:reading.id,questions:[{question:"Como será?",cards:["A Estrela"]}]}})).result;
