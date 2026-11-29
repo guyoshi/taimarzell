@@ -1,0 +1,60 @@
+/* Both themes use pink surfaces and rose botanical artwork. */
+:root { background: #280920; }
+body {
+  --cream: #fff1df;
+  --mint: #ffb8d3;
+  --gold: #dfbd85;
+  --line: #c86592;
+  background:
+    radial-gradient(circle at 50% -12%, #a21961 0, #6a174e 25%, transparent 54%),
+    radial-gradient(circle at 100% 72%, #6c1648 0, transparent 44%),
+    #280920;
+}
+.site-shell:before { opacity: .18; background: repeating-radial-gradient(circle at 12% 20%, transparent 0 24px, #ffc1dc17 25px 26px); }
+.ornament { opacity: .94; }
+.eyebrow { color: #ffd0e3; }
+.settings-link { background: #691348; border-color: #d577a2; }
+.demo-banner { color: #ffe2eb; border-color: #bd5f88; background: #5b133f; }
+.metric {
+  background: linear-gradient(145deg, #8c1d59, #59113f 72%);
+  border-color: #cc6b94;
+  box-shadow: 0 12px 22px #21071970, inset 0 0 23px #dc5b9430;
+}
+.metric svg { color: #ffe4df; }
+.metric:hover { border-color: var(--accent-soft); }
+.action-primary { background: linear-gradient(135deg, #ffffff24, transparent 65%), var(--accent); }
+.action-light { color: #4b1434; }
+.section-heading button { color: #ffbdd7; }
+.recent-card {
+  background: linear-gradient(117deg, #651645, #431037 64%, #5b1743);
+  border-color: #bd6893;
+  box-shadow: inset 0 0 28px #e4519130, 0 6px 15px #21071955;
+}
+.recent-card:after { opacity: .32; }
+.recent-date { color: #f8dfe9; }
+.status { background: #ffc6dd; color: #501039; }
+.status-waiting { background: #f8e8cf; color: #501039; }
+.bottom-nav {
+  background: linear-gradient(135deg, #681747f5, #330b2cf9);
+  border-color: #d5b07e;
+  box-shadow: 0 -10px 28px #210719aa;
+}
+.nav-item { color: #ffe4eb; }
+.nav-item.is-active { background: var(--accent); box-shadow: inset 0 0 0 1px #ffd2e6; }
+.nav-item.is-active svg { color: white; }
+.subpage > p:not(.eyebrow) { color: #f3dce7; }
+.toolbar input { background: #5d1642; border-color: #bb7396; }
+.toolbar input::placeholder { color: #efd0df; }
+.filter { border-color: #bb7396; color: #ffe3ec; }
+.filter.active { background: var(--accent); color: white; border-color: var(--accent); }
+.catalog-card, .library-grid > div, .theme-options label, .report-preview { background: #5a153f; border-color: #b85f8b; }
+.catalog-card p, .library-grid span { color: #f4dce7; }
+.catalog-card span:not(.avatar) { color: #ffb9d4; }
+.avatar { background: #ffbad2; color: #4b1434; }
+.theme-options { border-color: #bd6e93; }
+.theme-options small, .settings-note { color: #f6dce7; }
+.toast { box-shadow: 0 12px 25px #210719aa; }
+body[data-accent=raspberry] {
+  --accent: #e30b5d;
+  --accent-soft: #ff96b9;
+}
