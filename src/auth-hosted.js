@@ -13,10 +13,22 @@ function saveSession(next){
   if(!window.TAI_API_BASE)document.cookie="tai_token="+encodeURIComponent(session.access_token)+"; Path="+authBase+"; Secure; SameSite=Strict; Max-Age="+Math.max(1,session.expires_in||3600);
 }
 function clearSession(){session=null;localStorage.removeItem("tai-session");if(!window.TAI_API_BASE)document.cookie="tai_token=; Path="+authBase+"; Secure; SameSite=Strict; Max-Age=0"}
+function googleSignIn(){
+  const redirect=location.origin+location.pathname;
+  location.assign(supabaseOrigin+"/auth/v1/authorize?provider=google&redirect_to="+encodeURIComponent(redirect));
+}
+function oauthReturn(){
+  const params=new URLSearchParams(location.hash.slice(1));
+  if(!params.has("access_token")&&!params.has("error"))return "";
+  history.replaceState(null,"",location.pathname+location.search);
+  if(params.has("error"))return params.get("error_description")||"N�o foi poss�vel entrar com o Google.";
+  saveSession({access_token:params.get("access_token"),refresh_token:params.get("refresh_token"),expires_in:Number(params.get("expires_in"))||3600,token_type:params.get("token_type")});
+  return "";
+}
 async function authCall(path,body){
   const response=await fetch(supabaseOrigin+"/auth/v1/"+path,{method:"POST",headers:credentials,body:JSON.stringify(body)});
   const result=await response.json();
-  if(!response.ok)throw Error(result.msg||result.message||result.error_description||"Não foi possível entrar.");
+  if(!response.ok)throw Error(result.msg||result.message||result.error_description||"N�o foi poss�vel entrar.");
   return result;
 }
 async function token(){
@@ -32,15 +44,17 @@ async function verifyAccess(jwt){
   const user=await response.json();
   if(!response.ok||!user.email_confirmed_at||allowedEmail&&user.email?.toLowerCase()!==allowedEmail)throw Error("Confirme o e-mail da Tai antes de entrar.");
   const check=await fetch(authBase+"/api/snapshot",{headers:{Authorization:"Bearer "+jwt}});
-  if(!check.ok)throw Error("Esta conta não tem acesso ao painel da Tai.");
+  if(!check.ok)throw Error("Esta conta n�o tem acesso ao painel da Tai.");
 }
 async function restore(){
+  const oauthError=oauthReturn();
   if(session)try{
     const jwt=await token();
     await verifyAccess(jwt);unlock();return;
   }catch{}
-  clearSession();reveal();
+  clearSession();reveal();if(oauthError)gate.querySelector("[role=status]").textContent=oauthError;
 }
+gate.querySelector("[data-google]").addEventListener("click",googleSignIn);
 gate.querySelector("form").addEventListener("submit",async e=>{
   e.preventDefault();
   const form=e.currentTarget,button=form.querySelector("button"),message=gate.querySelector("[role=status]");
@@ -54,11 +68,6 @@ gate.querySelector("form").addEventListener("submit",async e=>{
   }catch(error){clearSession();message.textContent=error.message}
   finally{button.disabled=false}
 });
-gate.querySelector("[data-signup]").addEventListener("click",async()=>{
-  const message=gate.querySelector("[role=status]"),password=gate.querySelector('input[name=password]').value;
-  if(password.length<8){message.textContent="Escolha uma senha com pelo menos 8 caracteres.";return}
-  try{await authCall("signup",{email:(gate.querySelector('input[name=email]')?.value||allowedEmail).trim().toLowerCase(),password});message.textContent="Confira o e-mail da Tai, confirme o cadastro e depois entre."}
-  catch(error){message.textContent=error.message}
-});
 window.TaiHostedAuth={ready:()=>readyPromise,token,base:authBase,logout(){clearSession();location.reload()}};
 restore();
+
