@@ -45,7 +45,8 @@ async function taiUser(req){
 }
 async function serveTai(req){
   try{
-    const url=new URL(req.url),part=url.pathname.split(edgeBase)[1],localPath=part&&part.startsWith("/")?part:"/";
+    const url=new URL(req.url),path=url.pathname;
+    const localPath=path.includes(edgeBase)?path.slice(path.indexOf(edgeBase)+edgeBase.length)||"/":path.startsWith("/tai-marzell/")?path.slice("/tai-marzell".length):path;
     const origin=req.headers.get("origin");
     if(origin&&origin!==publicOrigin&&origin!==url.origin)return new Response("Origem inválida.",{status:403});
     const cors={"Access-Control-Allow-Origin":origin||publicOrigin,"Access-Control-Allow-Methods":"GET,POST,OPTIONS","Access-Control-Allow-Headers":"Authorization,Content-Type,apikey","Vary":"Origin"};
