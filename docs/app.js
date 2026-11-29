@@ -35,7 +35,7 @@ const iconPaths={
 };
 function iconButton(attr,id,label,icon){return '<button type="button" class="reading-icon" '+attr+'="'+html(id)+'" title="'+html(label)+'" aria-label="'+html(label)+'"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+iconPaths[icon]+'</svg></button>'}
 let importingCatalog=false;
-const importKey="tai-catalog44-import-v1";
+const importKey="tai-catalog-import-v2";
 async function importCatalog(manual=false){
   if(importingCatalog)return;
   importingCatalog=true;
@@ -46,13 +46,15 @@ async function importCatalog(manual=false){
     const response=await fetch(new URL("catalogo-tiragens.json",location.href),{cache:"no-store"});
     if(!response.ok)throw Error("Não foi possível carregar o catálogo.");
     const catalog=await response.json(), templates=catalog.tiragens;
-    if(!Array.isArray(templates)||templates.length!==44)throw Error("Catálogo incompleto.");
+    if(!Array.isArray(templates)||templates.length<44||new Set(templates.map(t=>nameKey(t.nome))).size!==templates.length)throw Error("Catálogo inválido ou com duplicações.");
     const current=await request(API_SNAPSHOT);
     const readings=current.readings.map(decodeReading), categories=[...current.categories];
     const existing=new Map(readings.map(r=>[nameKey(r.name),r]));
+    const versionKey=importKey+"-"+catalog.versao;
+    if(!manual&&localStorage.getItem(versionKey)==="1"){if(status)status.textContent="";return;}
     const needed=templates.filter(t=>{const r=existing.get(nameKey(t.nome));return !r||(!r.catalogPacked&&(!Array.isArray(r.questions)||r.priceBrlCents==null||!Array.isArray(r.indications)))});
-    if(!needed.length){localStorage.setItem(importKey,"1");if(status)status.textContent="Catálogo atualizado.";return;}
-    if(!manual&&localStorage.getItem(importKey)==="1") {if(status)status.textContent="";return;}
+    if(!needed.length){localStorage.setItem(versionKey,"1");if(status)status.textContent="Catálogo atualizado.";return;}
+    
     const send=(action,input)=>request(API_ACTION,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action,input})});
     let count=0;
     for(const t of needed){
@@ -60,7 +62,7 @@ async function importCatalog(manual=false){
       let category=categories.find(c=>nameKey(c.name)===nameKey(t.categoria));
       if(!category){category=(await send("save_category",{name:t.categoria})).result;categories.push(category)}
       const free=t.id===2, questions=free?[]:t.perguntas;
-      const input=old?readingInput(old):{name:t.nome,description:t.descricao,price:t.valor_eur,priceBrl:t.valor_brl,questions,indications:t.indicacoes,questionGuidance:free?t.perguntas.join(" "):"",durationMinutes:null,deliveryDays:3,deliveryType:"áudio",categoryId:category.id,tags:[],status:"active",imageFileId:null};
+      const input=old?readingInput(old):{name:t.nome,description:t.descricao,price:t.valor_eur,priceBrl:t.valor_brl,questions,indications:t.indicacoes,questionGuidance:free?t.perguntas.join(" "):(t.total_cartas?"Total: "+t.total_cartas+" cartas. Uma carta por pergunta.":""),durationMinutes:null,deliveryDays:3,deliveryType:"áudio",categoryId:category.id,tags:[],status:"active",imageFileId:null};
       if(old){input.description=old.description||t.descricao;input.priceBrl=old.priceBrlCents==null?t.valor_brl:old.priceBrlCents/100;input.questions=old.questions?.length?old.questions:questions;input.indications=old.indications?.length?old.indications:t.indicacoes;input.questionGuidance=old.questionGuidance||(free?t.perguntas.join(" "):"");input.categoryId=old.categoryId||category.id}
       const saved=(await send("save_reading",packReading(input))).result;
       existing.set(nameKey(t.nome),decodeReading(saved));
@@ -69,8 +71,8 @@ async function importCatalog(manual=false){
     await refresh();
     const names=new Set(data.readings.map(r=>nameKey(r.name)));
     if(!templates.every(t=>names.has(nameKey(t.nome))))throw Error("Importação incompleta. Use o botão para tentar novamente.");
-    localStorage.setItem(importKey,"1");
-    if(status)status.textContent="44 tiragens disponíveis no catálogo.";
+    localStorage.setItem(versionKey,"1");
+    if(status)status.textContent=data.readings.length+" tiragens disponíveis no catálogo.";
     notice("Catálogo importado com sucesso.");
   }catch(e){if(status)status.textContent="Importação não concluída: "+e.message;notice(e.message);try{await refresh()}catch{}}
   finally{importingCatalog=false;if(button)button.disabled=false}

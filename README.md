@@ -36,3 +36,9 @@ O acesso depende das permissões privadas da hospedagem. Não coloque dados reai
 ## Teste funcional no computador e celular
 
 Instale Node.js 20 ou superior e execute `node scripts/build-lite.mjs` e depois `node local-server.mjs --lan` nesta pasta. O terminal mostra uma senha temporária. Abra `http://IP-DO-COMPUTADOR:8000` no celular na mesma rede e entre com usuário `tai` e essa senha. Os dados ficam em `.local-data/` no computador e permanecem após encerrar o servidor. Este modo local usa HTTP na rede doméstica; use dados fictícios nos testes. O acesso pelo ChatGPT e a instalação como aplicativo exigem a publicação privada por HTTPS.
+
+## Gestão pelo ChatGPT
+
+O catálogo de modelos (sem dados de clientes) está em `docs/catalogo-tiragens.json` e `dist/catalogo-tiragens.json`. Mantenha os dois ficheiros iguais. A versão 2 contém 88 modelos; a importação autenticada no painel acrescenta nomes ausentes e preserva os registos existentes. Use a versão do catálogo para novas expansões; não remova entradas do JSON esperando apagar registos privados. A importação manual pode repor modelos removidos. Alterações ou exclusões de tiragens já importadas, clientes e sessões exigem as operações autenticadas do backend; não grave dados pessoais, comandos com dados pessoais ou tokens neste repositório público. A integração GitHub não autentica automaticamente no Supabase. Fotos são carregadas/trocadas/removidas pelo painel, em armazenamento privado; remover a associação não apaga o arquivo da biblioteca.
+
+Ao trabalhar pelo GPT, use a integração GitHub para alterações de código/modelos e a integração autorizada do backend para operações privadas. Não use credenciais públicas para contornar a autorização.

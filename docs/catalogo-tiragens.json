@@ -1,5 +1,5 @@
 {
-  "versao": 1,
+  "versao": 2,
   "moedas": [
     "BRL",
     "EUR"
@@ -13,7 +13,7 @@
     "🚫 Não atendo tarólogas/cartomantes ou quem faz trabalhos espirituais."
   ],
   "orientacao_autoconhecimento": "As leituras são instrumentos de reflexão e não substituem acompanhamento psicológico. As cartas não comprovam intenções, traição, manipulação ou abuso. Diante de risco ou violência, priorize a segurança e busque apoio especializado.",
-  "nota_precos": "Os preços das 32 novas tiragens são sugestões, sujeitos à aprovação.",
+  "nota_precos": "Novas tiragens: R$120 / €20; preço sugerido, editável no painel.",
   "tiragens": [
     {
       "id": 1,
@@ -967,6 +967,1011 @@
         "Evita conversas importantes por medo da reação da outra pessoa.",
         "Costuma parecer indiferente mesmo quando está emocionalmente envolvida."
       ]
+    },
+    {
+      "id": 45,
+      "categoria": "Carreira e vida profissional",
+      "nome": "Estou no Caminho Profissional Certo?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como você se sente na sua trajetória profissional?",
+        "Em que medida o trabalho atual se alinha aos seus objetivos?",
+        "Qual aspecto da carreira merece atenção?",
+        "O que dificulta sua realização profissional?",
+        "Que direção merece ser explorada?"
+      ],
+      "descricao": "Avalie a satisfação e o alinhamento do seu trabalho com seus objetivos.",
+      "indicacoes": [
+        "Está insatisfeita no trabalho.",
+        "Sente que não está evoluindo.",
+        "Questiona a profissão que escolheu."
+      ]
+    },
+    {
+      "id": 46,
+      "categoria": "Carreira e vida profissional",
+      "nome": "Devo Mudar de Emprego?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "O que motiva sua vontade de sair?",
+        "Qual vantagem existe em permanecer?",
+        "Qual dificuldade existe em permanecer?",
+        "O que precisa verificar antes de buscar outro emprego?",
+        "Qual próximo passo pode ajudar na decisão?"
+      ],
+      "descricao": "Reflita sobre permanecer no emprego atual ou buscar outro.",
+      "indicacoes": [
+        "Pensa em pedir demissão.",
+        "Tem medo de se arrepender.",
+        "Quer buscar outra empresa."
+      ]
+    },
+    {
+      "id": 47,
+      "categoria": "Carreira e vida profissional",
+      "nome": "Qual Caminho Profissional Devo Seguir?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual habilidade merece ser valorizada?",
+        "Que atividade combina com seus interesses?",
+        "Que área profissional vale explorar?",
+        "O que dificulta sua escolha?",
+        "Qual próximo passo pode ajudar a testar essa direção?"
+      ],
+      "descricao": "Explore habilidades, interesses e possibilidades de atuação.",
+      "indicacoes": [
+        "Não sabe qual profissão escolher.",
+        "Busca sua vocação.",
+        "Quer explorar novas possibilidades."
+      ]
+    },
+    {
+      "id": 48,
+      "categoria": "Carreira e vida profissional",
+      "nome": "Como Posso Crescer Profissionalmente?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como está seu desenvolvimento profissional?",
+        "Qual capacidade pode favorecer seu crescimento?",
+        "O que dificulta seu avanço?",
+        "Qual oportunidade merece atenção?",
+        "Que ação pode favorecer sua evolução?"
+      ],
+      "descricao": "Identifique recursos e obstáculos para avançar na carreira.",
+      "indicacoes": [
+        "Deseja uma promoção.",
+        "Sente que está estagnada.",
+        "Busca reconhecimento."
+      ]
+    },
+    {
+      "id": 49,
+      "categoria": "Carreira e vida profissional",
+      "nome": "Como Está Minha Imagem no Ambiente de Trabalho?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Que aspecto da sua postura merece atenção?",
+        "Qual característica profissional se destaca?",
+        "Que comportamento pode prejudicar sua imagem?",
+        "Que retorno concreto deve buscar dos colegas?",
+        "Como pode melhorar seu posicionamento?"
+      ],
+      "descricao": "Reflita sobre sua postura e os sinais observáveis de reconhecimento profissional.",
+      "indicacoes": [
+        "Tem dúvidas sobre sua imagem.",
+        "Quer melhorar sua comunicação.",
+        "Deseja compreender o retorno sobre seu trabalho."
+      ]
+    },
+    {
+      "id": 50,
+      "categoria": "Carreira e vida profissional",
+      "nome": "Devo Aceitar Essa Proposta de Trabalho?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual aspecto da proposta merece atenção?",
+        "Qual vantagem ela representa?",
+        "Qual desafio precisa considerar?",
+        "Como ela se alinha aos seus objetivos?",
+        "Que informação deve esclarecer antes de decidir?"
+      ],
+      "descricao": "Examine uma proposta concreta antes de decidir.",
+      "indicacoes": [
+        "Recebeu uma oferta de emprego.",
+        "Considera mudar de empresa.",
+        "Está insegura diante de uma proposta."
+      ]
+    },
+    {
+      "id": 51,
+      "categoria": "Carreira e vida profissional",
+      "nome": "Estou Preparada Para Abrir Meu Próprio Negócio?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual é sua motivação para empreender?",
+        "Qual capacidade favorece esse projeto?",
+        "Qual desafio precisa considerar?",
+        "O que falta no planejamento?",
+        "Que preparação deve priorizar?"
+      ],
+      "descricao": "Reflita sobre a preparação para empreender por conta própria.",
+      "indicacoes": [
+        "Quer trabalhar por conta própria.",
+        "Tem uma ideia de negócio.",
+        "Deseja empreender."
+      ]
+    },
+    {
+      "id": 52,
+      "categoria": "Carreira e vida profissional",
+      "nome": "Devo Fazer uma Mudança na Minha Carreira?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "O que motiva sua vontade de mudar de área?",
+        "O que precisa deixar para trás?",
+        "Qual possibilidade merece ser explorada?",
+        "Qual desafio pode dificultar a transição?",
+        "Que preparação deve priorizar?"
+      ],
+      "descricao": "Explore uma transição para outra área profissional.",
+      "indicacoes": [
+        "Deseja abandonar a profissão atual.",
+        "Quer mudar completamente de área.",
+        "Tem medo de recomeçar."
+      ]
+    },
+    {
+      "id": 53,
+      "categoria": "Trabalho e ambiente profissional",
+      "nome": "Estou Sendo Valorizada no Meu Trabalho?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Que sinais de reconhecimento percebe?",
+        "Qual contribuição sua merece visibilidade?",
+        "Que situação de desvalorização precisa observar?",
+        "O que dificulta seu reconhecimento?",
+        "Como pode defender melhor seu valor profissional?"
+      ],
+      "descricao": "Reflita sobre reconhecimento, respeito e condições de trabalho.",
+      "indicacoes": [
+        "Trabalha muito e recebe pouco reconhecimento.",
+        "Sente que suas contribuições são ignoradas.",
+        "Deseja se posicionar."
+      ]
+    },
+    {
+      "id": 54,
+      "categoria": "Trabalho e ambiente profissional",
+      "nome": "Como Lidar com Conflitos no Trabalho?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual é a principal dificuldade do conflito?",
+        "Como costuma reagir a essa situação?",
+        "Qual comportamento observável merece atenção?",
+        "Que informação precisa esclarecer?",
+        "Que postura pode favorecer a resolução?"
+      ],
+      "descricao": "Investigue a convivência profissional e alternativas de resolução.",
+      "indicacoes": [
+        "Enfrenta problemas com colegas.",
+        "Tem conflitos com a chefia.",
+        "Deseja melhorar a convivência."
+      ]
+    },
+    {
+      "id": 55,
+      "categoria": "Trabalho e ambiente profissional",
+      "nome": "Existe Algo que Preciso Saber Sobre Meu Ambiente de Trabalho?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual aspecto do ambiente merece atenção?",
+        "Como percebe a comunicação ao seu redor?",
+        "Que situação precisa compreender melhor?",
+        "Qual risco profissional concreto deve verificar?",
+        "Como pode agir com mais prudência?"
+      ],
+      "descricao": "Observe dinâmicas profissionais sem presumir intenções ocultas.",
+      "indicacoes": [
+        "Sente desconforto no trabalho.",
+        "Percebe mudanças na equipe.",
+        "Quer compreender melhor a convivência."
+      ]
+    },
+    {
+      "id": 56,
+      "categoria": "Dinheiro e vida financeira",
+      "nome": "Como Está Minha Relação com o Dinheiro?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como você se sente diante do dinheiro?",
+        "Qual crença influencia suas decisões financeiras?",
+        "Qual hábito merece revisão?",
+        "O que dificulta sua tranquilidade financeira?",
+        "Que atitude pode favorecer uma relação equilibrada?"
+      ],
+      "descricao": "Explore crenças, hábitos e emoções relacionados ao dinheiro.",
+      "indicacoes": [
+        "Sente culpa ao gastar.",
+        "Tem medo de faltar dinheiro.",
+        "Deseja compreender seus hábitos."
+      ]
+    },
+    {
+      "id": 57,
+      "categoria": "Dinheiro e vida financeira",
+      "nome": "Estou Preparada para uma Grande Decisão Financeira?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como avalia sua preparação financeira?",
+        "Qual vantagem espera obter?",
+        "Qual risco deve verificar?",
+        "Que informação financeira ainda falta?",
+        "Qual critério deve orientar sua decisão?"
+      ],
+      "descricao": "Reflita sobre uma compra ou compromisso financeiro antes de decidir. Não substitui análise financeira.",
+      "indicacoes": [
+        "Pensa em comprar um imóvel ou veículo.",
+        "Considera um financiamento.",
+        "Está insegura sobre uma grande despesa."
+      ]
+    },
+    {
+      "id": 58,
+      "categoria": "Dinheiro e vida financeira",
+      "nome": "O Que Está Impedindo Minha Estabilidade Financeira?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual é sua principal dificuldade financeira?",
+        "Qual hábito pode dificultar sua estabilidade?",
+        "Que compromisso financeiro merece atenção?",
+        "Que mudança prática vale considerar?",
+        "Qual prioridade favorece sua organização?"
+      ],
+      "descricao": "Identifique prioridades de organização financeira sem prever resultados.",
+      "indicacoes": [
+        "Tem dificuldade em guardar dinheiro.",
+        "Sente que o dinheiro nunca é suficiente.",
+        "Quer organizar suas contas."
+      ]
+    },
+    {
+      "id": 59,
+      "categoria": "Dinheiro e vida financeira",
+      "nome": "Devo Investir Nesse Projeto ou Negócio?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual aspecto da oportunidade merece análise?",
+        "Qual risco precisa investigar?",
+        "Que informação falta sobre o projeto?",
+        "Qual impacto no seu orçamento precisa calcular?",
+        "Que condição deve estar satisfeita antes de avançar?"
+      ],
+      "descricao": "Reflita sobre uma oportunidade de investimento ou sociedade. Verifique os números e busque orientação qualificada antes de investir.",
+      "indicacoes": [
+        "Considera entrar numa sociedade.",
+        "Deseja investir em projeto de terceiros.",
+        "Tem dúvidas sobre comprometer economias."
+      ]
+    },
+    {
+      "id": 60,
+      "categoria": "Saúde, bem-estar e autocuidado",
+      "nome": "Estou Cuidando de Mim Como Deveria?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como está seu autocuidado?",
+        "Qual necessidade pessoal está negligenciando?",
+        "O que dificulta reservar tempo para si?",
+        "Qual hábito de autocuidado merece atenção?",
+        "Que pequeno passo pode melhorar sua rotina?"
+      ],
+      "descricao": "Reflita sobre autocuidado e descanso, sem diagnóstico ou avaliação clínica.",
+      "indicacoes": [
+        "Está sobrecarregada.",
+        "Deixa o bem-estar em segundo plano.",
+        "Quer desenvolver hábitos de autocuidado."
+      ]
+    },
+    {
+      "id": 61,
+      "categoria": "Saúde, bem-estar e autocuidado",
+      "nome": "O Que Preciso Mudar na Minha Rotina?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como sua rotina afeta sua qualidade de vida?",
+        "Qual hábito consome tempo demais?",
+        "Qual prioridade está sendo deixada de lado?",
+        "O que pode simplificar?",
+        "Qual mudança prática pode iniciar?"
+      ],
+      "descricao": "Observe a distribuição de tempo e prioridades.",
+      "indicacoes": [
+        "Vive na correria.",
+        "Tem dificuldade em organizar prioridades.",
+        "Deseja uma rotina mais leve."
+      ]
+    },
+    {
+      "id": 62,
+      "categoria": "Saúde, bem-estar e autocuidado",
+      "nome": "Estou Emocionalmente Sobrecarregada?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual situação exige mais de você emocionalmente?",
+        "Qual responsabilidade ocupa espaço demais?",
+        "Qual necessidade emocional está negligenciando?",
+        "Que responsabilidade pode compartilhar?",
+        "Que apoio vale buscar?"
+      ],
+      "descricao": "Reflita sobre demandas emocionais e possibilidades de apoio; não substitui cuidados de saúde.",
+      "indicacoes": [
+        "Sente que precisa dar conta de tudo.",
+        "Tem dificuldade em pedir ajuda.",
+        "Está se sentindo desgastada."
+      ]
+    },
+    {
+      "id": 63,
+      "categoria": "Saúde, bem-estar e autocuidado",
+      "nome": "Como Posso Reconectar-me Comigo Mesma?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como está sua conexão com suas vontades?",
+        "Qual interesse pessoal ficou de lado?",
+        "O que a afasta de atividades satisfatórias?",
+        "Qual atividade merece ser retomada?",
+        "Que espaço pode reservar para si?"
+      ],
+      "descricao": "Reconheça interesses e necessidades pessoais fora das obrigações.",
+      "indicacoes": [
+        "Vive no automático.",
+        "Cumpre obrigações sem tempo para si.",
+        "Quer recuperar interesses pessoais."
+      ]
+    },
+    {
+      "id": 64,
+      "categoria": "Família e relações familiares",
+      "nome": "Como Está Minha Relação com Minha Família?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como percebe a dinâmica familiar?",
+        "Qual dificuldade afeta a convivência?",
+        "Como costuma reagir aos conflitos?",
+        "Que assunto merece ser conversado?",
+        "Que postura pode favorecer a convivência?"
+      ],
+      "descricao": "Reflita sobre convivência e comunicação familiar.",
+      "indicacoes": [
+        "Enfrenta conflitos familiares.",
+        "Sente distanciamento.",
+        "Deseja melhorar a comunicação."
+      ]
+    },
+    {
+      "id": 65,
+      "categoria": "Família e relações familiares",
+      "nome": "Como Lidar com uma Pessoa Difícil da Minha Família?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual dificuldade caracteriza essa convivência?",
+        "Qual atitude observável merece atenção?",
+        "Como você costuma reagir?",
+        "Qual limite precisa estabelecer?",
+        "Que postura pode ajudar a preservar seu bem-estar?"
+      ],
+      "descricao": "Explore a convivência com um familiar específico.",
+      "indicacoes": [
+        "Tem conflitos com um familiar.",
+        "Sente que seus limites são ultrapassados.",
+        "Não sabe como lidar com essa pessoa."
+      ]
+    },
+    {
+      "id": 66,
+      "categoria": "Família e relações familiares",
+      "nome": "Maternidade: Como Estou Vivendo Meu Papel de Mãe?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como está vivenciando a maternidade?",
+        "Qual dificuldade exige mais de você?",
+        "O que alimenta sua autocobrança?",
+        "Qual necessidade pessoal ficou de lado?",
+        "Que apoio pode favorecer seu equilíbrio?"
+      ],
+      "descricao": "Reflita sobre a experiência da maternidade, sem julgar seu valor como mãe.",
+      "indicacoes": [
+        "Tem dificuldade em conciliar maternidade e vida pessoal.",
+        "Sente culpa por descansar.",
+        "Deseja compreender suas cobranças."
+      ]
+    },
+    {
+      "id": 67,
+      "categoria": "Família e relações familiares",
+      "nome": "Estou Conseguindo Construir uma Relação Saudável com Meu Filho?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como percebe o vínculo entre vocês?",
+        "Qual dificuldade de convivência merece atenção?",
+        "Como sua comunicação influencia as interações?",
+        "Que necessidade precisa escutar diretamente dele?",
+        "Que atitude pode favorecer a proximidade?"
+      ],
+      "descricao": "Reflita sobre comunicação e vínculo com seu filho, sem interpretar pensamentos privados.",
+      "indicacoes": [
+        "Sente distância do filho.",
+        "Tem dificuldades de comunicação.",
+        "Deseja fortalecer o vínculo."
+      ]
+    },
+    {
+      "id": 68,
+      "categoria": "Família e relações familiares",
+      "nome": "Preciso Estabelecer Limites com Minha Família?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Em qual situação seus limites são ultrapassados?",
+        "O que dificulta dizer não?",
+        "Como o medo de desagradar influencia suas decisões?",
+        "Qual responsabilidade precisa deixar de assumir?",
+        "Que limite pode comunicar de forma segura?"
+      ],
+      "descricao": "Observe interferências familiares e possibilidades de posicionamento.",
+      "indicacoes": [
+        "Sua família interfere nas decisões.",
+        "Tem dificuldade em dizer não.",
+        "Assume responsabilidades alheias."
+      ]
+    },
+    {
+      "id": 69,
+      "categoria": "Amizades e vida social",
+      "nome": "Como Estão Minhas Amizades Atualmente?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como percebe sua vida social?",
+        "Qual amizade contribui positivamente para sua vida?",
+        "Qual vínculo merece revisão?",
+        "Como costuma se posicionar nas amizades?",
+        "Que atitude pode fortalecer vínculos saudáveis?"
+      ],
+      "descricao": "Avalie seu círculo de amizades e a qualidade dos vínculos.",
+      "indicacoes": [
+        "Sente que as amizades estão mudando.",
+        "Questiona algumas relações.",
+        "Quer melhorar sua vida social."
+      ]
+    },
+    {
+      "id": 70,
+      "categoria": "Amizades e vida social",
+      "nome": "Essa Amizade é Verdadeira?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como percebe a dinâmica dessa amizade?",
+        "Que sinais de reciprocidade observa?",
+        "Qual atitude merece atenção?",
+        "O que está causando suas dúvidas?",
+        "Que critério pode ajudar a decidir sobre esse vínculo?"
+      ],
+      "descricao": "Reflita sobre atitudes concretas, reciprocidade e confiança numa amizade específica.",
+      "indicacoes": [
+        "Desconfia de uma amizade.",
+        "Percebe falta de reciprocidade.",
+        "Não sabe se deve continuar investindo nela."
+      ]
+    },
+    {
+      "id": 71,
+      "categoria": "Amizades e vida social",
+      "nome": "Por Que Minhas Amizades Não Duram?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual padrão se repete nas suas amizades?",
+        "Como reage a conflitos?",
+        "Que expectativa influencia seus vínculos?",
+        "O que dificulta manter contato?",
+        "Que mudança de comportamento vale experimentar?"
+      ],
+      "descricao": "Explore padrões de convivência e manutenção de vínculos.",
+      "indicacoes": [
+        "Perde amizades com frequência.",
+        "Tem dificuldade em manter vínculos.",
+        "Deseja compreender seus padrões sociais."
+      ]
+    },
+    {
+      "id": 72,
+      "categoria": "Amizades e vida social",
+      "nome": "Estou Cercada pelas Pessoas Certas?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como seu círculo social influencia suas escolhas?",
+        "Qual relação favorece seu crescimento?",
+        "Qual vínculo prejudica seu bem-estar?",
+        "Que sinal concreto indica a necessidade de distância?",
+        "Que critério deseja adotar ao escolher companhias?"
+      ],
+      "descricao": "Reflita sobre as influências do círculo social mais amplo.",
+      "indicacoes": [
+        "Sente desconforto com certas companhias.",
+        "Está mudando de círculo social.",
+        "Busca conexões mais positivas."
+      ]
+    },
+    {
+      "id": 73,
+      "categoria": "Estudos, projetos e objetivos",
+      "nome": "Estou no Curso ou Formação Certa?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como se sente no curso atual?",
+        "Em que medida ele corresponde aos seus interesses?",
+        "Qual dificuldade prejudica seu aproveitamento?",
+        "O que precisa verificar antes de mudar de curso?",
+        "Que atitude favorece seu desenvolvimento acadêmico?"
+      ],
+      "descricao": "Reflita sobre sua identificação com a formação atual.",
+      "indicacoes": [
+        "Pensa em abandonar um curso.",
+        "Questiona a formação escolhida.",
+        "Perdeu a motivação para estudar."
+      ]
+    },
+    {
+      "id": 74,
+      "categoria": "Estudos, projetos e objetivos",
+      "nome": "Como Posso Concretizar Meu Projeto?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Em que fase está seu projeto?",
+        "Qual é seu principal ponto forte?",
+        "Qual obstáculo pode dificultar sua execução?",
+        "Que aspecto exige planejamento?",
+        "Qual próximo passo pode realizar?"
+      ],
+      "descricao": "Examine um projeto específico e seus próximos passos.",
+      "indicacoes": [
+        "Quer tirar uma ideia do papel.",
+        "Está encontrando dificuldades para avançar.",
+        "Precisa organizar o projeto."
+      ]
+    },
+    {
+      "id": 75,
+      "categoria": "Estudos, projetos e objetivos",
+      "nome": "O Que Está Me Impedindo de Alcançar Meus Objetivos?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual comportamento dificulta seu progresso?",
+        "Qual medo influencia suas decisões?",
+        "O que desvia sua atenção?",
+        "Que hábito precisa rever?",
+        "Qual atitude pode ajudar você a avançar?"
+      ],
+      "descricao": "Explore padrões que dificultam o progresso em seus objetivos pessoais.",
+      "indicacoes": [
+        "Procrastina constantemente.",
+        "Começa projetos sem terminar.",
+        "Tem muitos objetivos e não sabe priorizar."
+      ]
+    },
+    {
+      "id": 76,
+      "categoria": "Estudos, projetos e objetivos",
+      "nome": "É o Momento de Recomeçar em Outra Cidade ou País?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "O que motiva sua vontade de mudar?",
+        "Qual expectativa deposita nessa nova etapa?",
+        "Qual desafio pessoal precisa considerar?",
+        "O que essa mudança implica deixar para trás?",
+        "Que preparação prática deve priorizar?"
+      ],
+      "descricao": "Reflita sobre motivações e preparação para uma mudança geográfica.",
+      "indicacoes": [
+        "Pensa em emigrar.",
+        "Deseja mudar de cidade.",
+        "Tem medo de recomeçar."
+      ]
+    },
+    {
+      "id": 77,
+      "categoria": "Espiritualidade e desenvolvimento espiritual",
+      "nome": "Como Está Minha Conexão Espiritual?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como vivencia sua espiritualidade atualmente?",
+        "Qual prática favorece sua conexão interior?",
+        "Qual aspecto merece atenção?",
+        "O que dificulta reservar espaço para essa dimensão?",
+        "Que prática deseja desenvolver?"
+      ],
+      "descricao": "Explore crenças e práticas espirituais como reflexão simbólica.",
+      "indicacoes": [
+        "Quer se aproximar da espiritualidade.",
+        "Sente falta de conexão interior.",
+        "Deseja refletir sobre suas crenças."
+      ]
+    },
+    {
+      "id": 78,
+      "categoria": "Espiritualidade e desenvolvimento espiritual",
+      "nome": "Qual é o Meu Propósito Nesta Fase da Vida?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "O que dá sentido à sua vida atualmente?",
+        "Qual talento merece desenvolvimento?",
+        "Qual área merece mais dedicação?",
+        "O que dificulta reconhecer suas possibilidades?",
+        "Que direção pode trazer mais significado?"
+      ],
+      "descricao": "Reflita sobre sentido, valores e capacidades pessoais.",
+      "indicacoes": [
+        "Questiona seu propósito.",
+        "Não sabe que direção seguir.",
+        "Busca uma vida mais significativa."
+      ]
+    },
+    {
+      "id": 79,
+      "categoria": "Espiritualidade e desenvolvimento espiritual",
+      "nome": "Estou Vivendo uma Fase de Transformação?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual mudança caracteriza a fase atual?",
+        "O que essa experiência revela sobre você?",
+        "O que precisa deixar para trás?",
+        "Qual característica deseja desenvolver?",
+        "Que atitude pode favorecer essa transição?"
+      ],
+      "descricao": "Compreenda simbolicamente uma fase de mudanças.",
+      "indicacoes": [
+        "Encerra uma fase importante.",
+        "Já não se identifica com a vida atual.",
+        "Deseja começar uma nova etapa."
+      ]
+    },
+    {
+      "id": 80,
+      "categoria": "Espiritualidade e desenvolvimento espiritual",
+      "nome": "O Que Preciso Aprender com Esta Fase da Minha Vida?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual desafio está enfrentando?",
+        "O que percebeu sobre si nessa experiência?",
+        "Qual atitude merece ser reconsiderada?",
+        "Que aspecto da situação precisa compreender?",
+        "Que aprendizado deseja levar adiante?"
+      ],
+      "descricao": "Reflita sobre uma experiência difícil sem presumir que todo sofrimento tem um propósito.",
+      "indicacoes": [
+        "Vive um momento de incerteza.",
+        "Está passando por uma fase difícil.",
+        "Quer compreender suas experiências."
+      ]
+    },
+    {
+      "id": 81,
+      "categoria": "Grandes decisões e mudanças",
+      "nome": "Qual Decisão Devo Tomar Neste Momento?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "O que está em jogo nessa decisão?",
+        "Qual vantagem o primeiro caminho apresenta?",
+        "Qual vantagem o segundo caminho apresenta?",
+        "Que risco precisa comparar entre as opções?",
+        "Que critério pessoal deve orientar sua escolha?"
+      ],
+      "descricao": "Compare duas possibilidades de maneira equilibrada antes de decidir.",
+      "indicacoes": [
+        "Está dividida entre duas possibilidades.",
+        "Tem medo de errar.",
+        "Enfrenta uma decisão importante."
+      ]
+    },
+    {
+      "id": 82,
+      "categoria": "Grandes decisões e mudanças",
+      "nome": "O Que Preciso Deixar Para Trás Para Avançar?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "O que dificulta seu avanço?",
+        "Qual situação já não faz sentido?",
+        "Qual medo dificulta encerrar esse ciclo?",
+        "O que precisa aceitar?",
+        "Qual primeiro passo pode dar?"
+      ],
+      "descricao": "Reconheça o que precisa encerrar para iniciar uma nova etapa.",
+      "indicacoes": [
+        "Sente que está estagnada.",
+        "Tem dificuldade em encerrar ciclos.",
+        "Adia mudanças importantes."
+      ]
+    },
+    {
+      "id": 83,
+      "categoria": "Grandes decisões e mudanças",
+      "nome": "Estou no Momento Certo Para Começar Algo Novo?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como está sua preparação para começar?",
+        "Qual recurso já possui?",
+        "O que precisa organizar?",
+        "Qual obstáculo merece atenção?",
+        "Qual próximo passo pode dar?"
+      ],
+      "descricao": "Avalie sua preparação para uma nova etapa.",
+      "indicacoes": [
+        "Deseja iniciar uma atividade.",
+        "Pensa em mudar de vida.",
+        "Sente insegurança diante de um começo."
+      ]
+    },
+    {
+      "id": 84,
+      "categoria": "Tiragens Gerais",
+      "nome": "Panorama Geral da Minha Vida",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Momento atual: qual é o tema predominante da sua vida? — 1 carta",
+        "Vida amorosa: como você percebe sua vida afetiva? — 1 carta",
+        "Vida amorosa: que aspecto merece atenção? — 1 carta",
+        "Vida profissional: como está sua satisfação profissional? — 1 carta",
+        "Vida profissional: qual aspecto merece revisão? — 1 carta",
+        "Vida financeira: como percebe sua organização financeira? — 1 carta",
+        "Vida financeira: qual ponto deve verificar nas suas finanças? — 1 carta",
+        "Família: como percebe suas relações familiares? — 1 carta",
+        "Amizades: como percebe suas relações de amizade? — 1 carta",
+        "Bem-estar: qual necessidade pessoal merece atenção? — 1 carta",
+        "Qual é o principal desafio deste momento? — 1 carta",
+        "Qual orientação pode guiar seu próximo passo? — 1 carta"
+      ],
+      "descricao": "Visão ampla do presente, com áreas independentes e orientação prática. Uma carta por pergunta, 12 cartas no total.",
+      "indicacoes": [
+        "Quer olhar várias áreas da vida.",
+        "Sente que algumas áreas estão melhor que outras.",
+        "Deseja identificar prioridades."
+      ],
+      "cartas_por_pergunta": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total_cartas": 12
+    },
+    {
+      "id": 85,
+      "categoria": "Tiragens Gerais",
+      "nome": "O Que Preciso Saber Neste Momento?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual situação mais influencia sua vida neste momento? — 1 carta",
+        "O que você pode estar deixando de perceber? — 1 carta",
+        "Qual área merece prioridade? — 1 carta",
+        "Qual oportunidade vale explorar? — 1 carta",
+        "Que atitude merece ser evitada? — 1 carta",
+        "Qual mudança precisa considerar? — 1 carta",
+        "Que próximo passo pode dar? — 1 carta"
+      ],
+      "descricao": "Leitura aberta para reconhecer prioridades e possibilidades. Uma carta por pergunta, sete cartas no total.",
+      "indicacoes": [
+        "Não sabe exatamente o que perguntar.",
+        "Sente necessidade de clareza.",
+        "Quer identificar uma prioridade."
+      ],
+      "cartas_por_pergunta": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total_cartas": 7
+    },
+    {
+      "id": 86,
+      "categoria": "Tiragens Gerais",
+      "nome": "Os Próximos Meses",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Qual tema pode orientar os próximos três meses? — 1 carta",
+        "Vida amorosa: que tendência simbólica merece atenção? — 1 carta",
+        "Vida amorosa: que atitude pode favorecer sua vida afetiva? — 1 carta",
+        "Vida profissional: que tendência simbólica merece atenção? — 1 carta",
+        "Vida profissional: que possibilidade vale explorar? — 1 carta",
+        "Vida financeira: qual aspecto da organização financeira merece atenção? — 1 carta",
+        "Vida financeira: que preparação financeira vale priorizar? — 1 carta",
+        "Família: qual tema familiar merece atenção? — 1 carta",
+        "Amizades: qual tema social merece atenção? — 1 carta",
+        "Bem-estar: qual necessidade pessoal vale priorizar? — 1 carta",
+        "Qual desafio vale se preparar para enfrentar? — 1 carta",
+        "Qual atitude pode favorecer esse período? — 1 carta"
+      ],
+      "descricao": "Reflexão simbólica sobre os próximos três meses, sem previsões garantidas. Uma carta por pergunta, 12 cartas no total.",
+      "indicacoes": [
+        "Quer refletir sobre os próximos três meses.",
+        "Está iniciando uma fase nova.",
+        "Deseja se preparar para mudanças."
+      ],
+      "cartas_por_pergunta": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total_cartas": 12
+    },
+    {
+      "id": 87,
+      "categoria": "Tiragens Gerais",
+      "nome": "Minha Vida Está Caminhando na Direção Certa?",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Em que direção suas escolhas atuais a conduzem? — 1 carta",
+        "O que está construindo de positivo? — 1 carta",
+        "Qual padrão dificulta seu progresso? — 1 carta",
+        "Qual área precisa de mudança? — 1 carta",
+        "O que vale preservar? — 1 carta",
+        "Qual deve ser sua próxima prioridade? — 1 carta",
+        "Que ação pode aproximá-la da vida desejada? — 1 carta"
+      ],
+      "descricao": "Avalie a direção construída pelas suas escolhas, sem tratar o destino como certeza. Uma carta por pergunta, sete cartas no total.",
+      "indicacoes": [
+        "Vive no automático.",
+        "Questiona suas escolhas.",
+        "Quer avaliar a direção da própria vida."
+      ],
+      "cartas_por_pergunta": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total_cartas": 7
+    },
+    {
+      "id": 88,
+      "categoria": "Tiragens Gerais",
+      "nome": "Equilíbrio e Prioridades",
+      "valor_brl": 120,
+      "valor_eur": 20,
+      "origem": "Expansão do catálogo",
+      "perguntas": [
+        "Como está distribuindo sua atenção? — 1 carta",
+        "Qual responsabilidade consome mais energia? — 1 carta",
+        "Qual necessidade pessoal está negligenciando? — 1 carta",
+        "Qual pendência contribui para seu desgaste? — 1 carta",
+        "O que precisa deixar de assumir? — 1 carta",
+        "Qual prioridade merece sua energia? — 1 carta",
+        "Que mudança prática pode favorecer seu equilíbrio? — 1 carta"
+      ],
+      "descricao": "Identifique excessos e necessidades negligenciadas. Uma carta por pergunta, sete cartas no total.",
+      "indicacoes": [
+        "Tem responsabilidades demais.",
+        "Deixa suas necessidades de lado.",
+        "Quer reorganizar prioridades."
+      ],
+      "cartas_por_pergunta": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "total_cartas": 7
     }
-  ]
+  ],
+  "nota_expansao": "Para Onde Minha Vida Está Me Levando? consolidada em Minha Vida Está Caminhando na Direção Certa? para evitar duplicação de finalidade. Saúde e finanças são temas de reflexão, não diagnósticos ou aconselhamento profissional."
 }
