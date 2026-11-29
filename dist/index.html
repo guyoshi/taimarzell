@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#00372d">
+  <meta name="description" content="Pr�via visual do painel privado Tai Marzell.">
+  <title>Tai Marzell � Pr�via visual</title>
+  <link rel="icon" type="image/svg+xml" href="assets/card-back.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-accent="pink">
+  <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-home" viewBox="0 0 32 32"><path d="M3 15 16 4l13 11M7 13v15h18V13M13 28V18h6v10"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 32 32"><rect x="7" y="4" width="20" height="25" rx="2"/><path d="M5 8H4a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h3m10-18 1.4 4.6L23 16l-4.6 1.4L17 22l-1.4-4.6L11 16l4.6-1.4Z"/></symbol>
+    <symbol id="i-people" viewBox="0 0 32 32"><circle cx="12" cy="10" r="5"/><path d="M2 27v-2a9 9 0 0 1 18 0v2H2Zm20-21a5 5 0 0 1 0 9m0 3a8 8 0 0 1 8 8v1h-7"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 32 32"><path d="M2 10V7a3 3 0 0 1 3-3h8l3 4h11a3 3 0 0 1 3 3v15a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V10Zm0 4h28"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 32 32"><path d="M2 28h28M5 25v-8h5v8m2 0V11h5v14m2 0V4h6v21"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 32 32"><path d="M16 4v24M4 16h24"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 32 32"><circle cx="16" cy="16" r="5"/><path d="M16 2v5m0 18v5M2 16h5m18 0h5M6 6l4 4m12 12 4 4M26 6l-4 4M10 22l-4 4"/></symbol>
+  </svg>
+
+  <div class="site-shell">
+    <div class="ornament ornament-left" aria-hidden="true"></div>
+    <div class="ornament ornament-right" aria-hidden="true"></div>
+    <header class="brand-header">
+      <p class="eyebrow">Painel privado <span class="eyebrow-mark">?</span> Organiza��o pessoal</p>
+      <h1>Tai Marzell</h1>
+      <div class="brand-divider" aria-hidden="true"><span>?</span></div>
+      <p class="brand-subtitle">Leituras <b>�</b> Clientes <b>�</b> Arquivos privados</p>
+      <button class="settings-link" type="button" data-page="settings" aria-label="Abrir configura��es"><svg><use href="#i-settings"/></svg></button>
+    </header>
+
+    <main id="content" tabindex="-1">
+      <section class="page is-active" id="page-home" aria-labelledby="home-title">
+        <h2 id="home-title" class="sr-only">In�cio</h2>
+        <div class="demo-banner"><span class="demo-dot"></span> Pr�via visual com dados ilustrativos</div>
+        <div class="metrics">
+          <button class="metric" type="button" data-page="readings"><svg><use href="#i-cards"/></svg><strong>37</strong><span>Tiragens</span></button>
+          <button class="metric" type="button" data-page="clients"><svg><use href="#i-people"/></svg><strong>18</strong><span>Clientes</span></button>
+          <button class="metric" type="button" data-page="files"><svg><use href="#i-folder"/></svg><strong>12</strong><span>Arquivos</span></button>
+          <button class="metric" type="button" data-page="reports"><svg><use href="#i-chart"/></svg><strong class="metric-label">Relat�rios</strong><span>Vis�o geral</span></button>
+        </div>
+        <div class="quick-actions">
+          <button class="action action-primary" type="button" data-action="Nova tiragem"><svg><use href="#i-cards"/></svg><span>Nova tiragem</span></button>
+          <button class="action action-light" type="button" data-action="Novo cliente"><svg><use href="#i-people"/></svg><span>Novo cliente</span></button>
+        </div>
+        <div class="section-heading"><h2>Tiragens recentes</h2><button type="button" data-page="readings">Ver todas</button></div>
+        <div class="recent-list">
+          <button class="recent-card" type="button" data-action="Abrir leitura de exemplo"><img src="assets/card-back.svg" width="80" height="120" alt="Verso ilustrativo de carta de tarot"><span class="recent-copy"><strong>Mira S.</strong><span class="recent-type">Tiragem � 3 cartas</span><span class="recent-date">24 jan 2025</span></span><span class="status">Conclu�da</span><span class="card-chevron" aria-hidden="true">></span></button>
+          <button class="recent-card" type="button" data-action="Abrir leitura de exemplo"><img src="assets/card-back.svg" width="80" height="120" alt="Verso ilustrativo de carta de tarot"><span class="recent-copy"><strong>Rafael C.</strong><span class="recent-type">Tiragem � Cruz Celta</span><span class="recent-date">22 jan 2025</span></span><span class="status">Conclu�da</span><span class="card-chevron" aria-hidden="true">></span></button>
+          <button class="recent-card" type="button" data-action="Abrir leitura de exemplo"><img src="assets/card-back.svg" width="80" height="120" alt="Verso ilustrativo de carta de tarot"><span class="recent-copy"><strong>L�via M.</strong><span class="recent-type">Tiragem � 5 cartas</span><span class="recent-date">20 jan 2025</span></span><span class="status status-waiting">Em andamento</span><span class="card-chevron" aria-hidden="true">></span></button>
+        </div>
+      </section>
+
+      <section class="page subpage" id="page-readings" aria-labelledby="readings-title" hidden>
+        <p class="eyebrow">O seu cat�logo</p><h2 id="readings-title">Tiragens</h2><p>Crie, organize e encontre as suas tiragens.</p>
+        <div class="toolbar"><input aria-label="Pesquisar tiragens" placeholder="Pesquisar tiragens" type="search"><button class="small-accent" type="button" data-action="Nova tiragem">Adicionar</button></div>
+        <div class="filter-row"><span class="filter active">Todas</span><span class="filter">Ativas</span><span class="filter">Pausadas</span><span class="filter">Arquivadas</span></div>
+        <div class="catalog-card"><img src="assets/card-back.svg" alt="Carta ilustrativa" width="62" height="92"><div><h3>Leitura de 3 cartas</h3><p>Exemplo de tiragem � Ativa</p><span>Pre�o e dura��o configur�veis</span></div></div>
+        <div class="catalog-card"><img src="assets/card-back.svg" alt="Carta ilustrativa" width="62" height="92"><div><h3>Cruz Celta</h3><p>Exemplo de tiragem � Ativa</p><span>Descri��o e imagem edit�veis</span></div></div>
+      </section>
+      <section class="page subpage" id="page-clients" aria-labelledby="clients-title" hidden>
+        <p class="eyebrow">Pessoas e hist�rias</p><h2 id="clients-title">Clientes</h2><p>Hist�rico e arquivos de cada pessoa num s� lugar.</p>
+        <div class="toolbar"><input aria-label="Pesquisar clientes" placeholder="Pesquisar clientes" type="search"><button class="small-accent" type="button" data-action="Novo cliente">Adicionar</button></div>
+        <div class="catalog-card person-card"><span class="avatar">MS</span><div><h3>Mira S.</h3><p>Exemplo � Hist�rico de tiragens</p></div></div>
+        <div class="catalog-card person-card"><span class="avatar">RC</span><div><h3>Rafael C.</h3><p>Exemplo � Notas e arquivos privados</p></div></div>
+        <button class="wide-action" type="button" data-action="Adicionar tiragem ao cliente">Adicionar tiragem ao cliente</button>
+      </section>
+      <section class="page subpage" id="page-files" aria-labelledby="files-title" hidden>
+        <p class="eyebrow">A sua biblioteca</p><h2 id="files-title">Arquivos</h2><p>Imagens, �udios, PDFs e liga��es organizados por categoria.</p>
+        <div class="library-grid"><div><svg><use href="#i-folder"/></svg><strong>Baralhos</strong><span>Imagens e refer�ncias</span></div><div><svg><use href="#i-folder"/></svg><strong>Leituras</strong><span>Arquivos por cliente</span></div><div><svg><use href="#i-folder"/></svg><strong>Materiais</strong><span>PDFs, �udio e links</span></div></div>
+        <button class="wide-action" type="button" data-action="Adicionar arquivo">Adicionar arquivo</button>
+      </section>
+      <section class="page subpage" id="page-reports" aria-labelledby="reports-title" hidden>
+        <p class="eyebrow">Vis�o geral</p><h2 id="reports-title">Relat�rios</h2><p>Um resumo simples do trabalho da Tai.</p>
+        <div class="report-preview"><span>Registos ilustrativos</span><strong>37</strong><p>Tiragens no cat�logo</p><div class="report-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </section>
+      <section class="page subpage" id="page-settings" aria-labelledby="settings-title" hidden>
+        <p class="eyebrow">Personaliza��o</p><h2 id="settings-title">Configura��es</h2><p>Compare os dois tons de destaque sobre a mesma identidade bot�nica.</p>
+        <fieldset class="theme-options"><legend>Cor de destaque</legend><label><input type="radio" name="accent" value="pink" checked><span class="swatch swatch-pink"></span><span><strong>Rosa vivo</strong><small>#FF007F</small></span></label><label><input type="radio" name="accent" value="raspberry"><span class="swatch swatch-raspberry"></span><span><strong>Framboesa</strong><small>#E30B5D</small></span></label></fieldset>
+        <div class="settings-note">A decora��o usa SVG leve; as anima��es respeitam a prefer�ncia de movimento reduzido do dispositivo.</div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navega��o principal">
+      <button class="nav-item is-active" type="button" data-page="home" aria-current="page"><svg><use href="#i-home"/></svg><span>In�cio</span></button>
+      <button class="nav-item" type="button" data-page="readings"><svg><use href="#i-cards"/></svg><span>Tiragens</span></button>
+      <button class="nav-item" type="button" data-page="clients"><svg><use href="#i-people"/></svg><span>Clientes</span></button>
+      <button class="nav-item" type="button" data-page="files"><svg><use href="#i-folder"/></svg><span>Arquivos</span></button>
+      <button class="nav-item" type="button" data-page="reports"><svg><use href="#i-chart"/></svg><span>Relat�rios</span></button>
+    </nav>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
+
