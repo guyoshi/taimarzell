@@ -22,7 +22,7 @@ function showPage(name) {
 }
 
 function notice(message) {
-  toast.textContent = `${message}: esta � uma pr�via visual. A gest�o de dados vir� na implementa��o.`;
+  toast.textContent = `${message}: esta é uma prévia visual. A gestão de dados virá na implementação.`;
   toast.classList.add('is-visible');
   clearTimeout(toastTimer);
   toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 4500);
@@ -47,4 +47,3 @@ document.querySelectorAll('input[name="accent"]').forEach((input) => {
     localStorage.setItem('tai-marzell-preview-accent', input.value);
   });
 });
-
