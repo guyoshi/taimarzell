@@ -48,11 +48,12 @@ async function verifyAccess(jwt){
 }
 async function restore(){
   const oauthError=oauthReturn();
+  let failure=oauthError;
   if(session)try{
     const jwt=await token();
     await verifyAccess(jwt);unlock();return;
-  }catch{}
-  clearSession();reveal();if(oauthError)gate.querySelector("[role=status]").textContent=oauthError;
+  }catch(error){failure=error.message||"Não foi possível carregar o painel."}
+  clearSession();reveal();if(failure)gate.querySelector("[role=status]").textContent=failure;
 }
 gate.querySelector("[data-google]").addEventListener("click",googleSignIn);
 gate.querySelector("form").addEventListener("submit",async e=>{
