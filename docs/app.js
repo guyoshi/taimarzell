@@ -73,3 +73,14 @@ document.querySelectorAll('input[name="accent"]').forEach(input=>input.addEventL
 [["setting-duration","durationMinutes"],["setting-days","deliveryDays"],["setting-delivery","deliveryType"]].forEach(([id,key])=>$("#"+id).addEventListener("change",e=>act("save_setting",{key,value:e.target.value}).catch(x=>notice(x.message))));
 $("#export-backup").addEventListener("click",()=>{const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="tai-marzell-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});
 window.TaiHostedAuth.ready().then(refresh).catch(e=>notice(e.message));if("serviceWorker" in navigator)navigator.serviceWorker.register("/taimarzell/sw.js").catch(()=>{});
+const privatePreviewUrls=new Map();
+const privatePreviewObserver=new MutationObserver(()=>{
+  for(const [image,url] of privatePreviewUrls)if(!image.isConnected){URL.revokeObjectURL(url);privatePreviewUrls.delete(image)}
+  document.querySelectorAll('img[src*="https://znmdusgcrmmvedmwjraa.supabase.co/functions/v1/tai-marzell/api/file/"]:not([data-private-loaded])').forEach(image=>{
+    image.dataset.privateLoaded="1";
+    const id=decodeURIComponent(new URL(image.src).pathname.split("/").pop());
+    image.src=location.pathname.startsWith("/taimarzell/")?"/taimarzell/taimarzell/assets/card-back.svg":"/functions/v1/tai-marzell/taimarzell/assets/card-back.svg";
+    fileBlobUrl(id).then(url=>{if(image.isConnected){image.src=url;privatePreviewUrls.set(image,url)}else URL.revokeObjectURL(url)}).catch(()=>{});
+  });
+});
+privatePreviewObserver.observe(document.body,{childList:true,subtree:true});

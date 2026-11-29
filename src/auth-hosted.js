@@ -55,7 +55,7 @@ gate.querySelector("form").addEventListener("submit",async e=>{
   finally{button.disabled=false}
 });
 gate.querySelector("[data-signup]").addEventListener("click",async()=>{
-  const message=gate.querySelector("[role=status]"),password=gate.querySelector("input").value;
+  const message=gate.querySelector("[role=status]"),password=gate.querySelector('input[name=password]').value;
   if(password.length<8){message.textContent="Escolha uma senha com pelo menos 8 caracteres.";return}
   try{await authCall("signup",{email:(gate.querySelector('input[name=email]')?.value||allowedEmail).trim().toLowerCase(),password});message.textContent="Confira o e-mail da Tai, confirme o cadastro e depois entre."}
   catch(error){message.textContent=error.message}

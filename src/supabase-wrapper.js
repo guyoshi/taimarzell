@@ -52,7 +52,7 @@ async function serveTai(req){
     if(req.method==="OPTIONS")return new Response(null,{status:204,headers:cors});
     const isStatic=req.method==="GET"&&!localPath.startsWith("/api/")&&localPath!=="/mcp";
     const user=isStatic?null:await taiUser(req);
-    if(!isStatic&&!user)return new Response(JSON.stringify({error:"Entre com a conta autorizada da Tai."}),{status:401,headers:{"Content-Type":"application/json","Cache-Control":"no-store"}});
+    if(!isStatic&&!user)return new Response(JSON.stringify({error:"Entre com a conta autorizada da Tai."}),{status:401,headers:{"Content-Type":"application/json","Cache-Control":"no-store",...cors}});
     const headers=new Headers(req.headers);
     headers.set("oai-authenticated-user-id",user?.id||"static");
     headers.set("origin",url.origin);
