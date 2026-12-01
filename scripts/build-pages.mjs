@@ -21,8 +21,9 @@ await writeFile(resolve(out,"app.js"),app);
 let enhancements=await readFile(resolve(root,"src","enhancements.js"),"utf8");
 enhancements=enhancements.replaceAll("/api/",api+"/api/").replaceAll("/assets/",base+"/assets/");
 await writeFile(resolve(out,"enhancements.js"),enhancements);
+await copyFile(resolve(root,"src","seasonal.js"),resolve(out,"seasonal.js"));
 await copyFile(resolve(root,"src","auth-hosted.js"),resolve(out,"auth-hosted.js"));
-for(const name of ["styles.css","pink-theme.css","desktop.css","themes.css"]){
+for(const name of ["styles.css","pink-theme.css","desktop.css","themes.css","seasonal.css"]){
   let css=await readFile(resolve(root,"src",name),"utf8");
   css=css.replaceAll("/assets/",base+"/assets/");
   await writeFile(resolve(out,name),css);
@@ -32,3 +33,5 @@ for(const name of ["botanical-corner.svg","card-back.svg","icon-192.png","icon-5
 await writeFile(resolve(out,"manifest.webmanifest"),JSON.stringify({name:"Tai Marzell",short_name:"Tai",start_url:base+"/",scope:base+"/",display:"standalone",background_color:"#FF007F",theme_color:"#FF007F",icons:[{src:base+"/assets/icon-192.png",sizes:"192x192",type:"image/png"},{src:base+"/assets/icon-512.png",sizes:"512x512",type:"image/png"}]}));
 await writeFile(resolve(out,"sw.js"),"self.addEventListener('install',()=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));");
 console.log("GitHub Pages bundle ready: "+out);
+
+
