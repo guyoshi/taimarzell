@@ -2,7 +2,7 @@ import { readFile, mkdir, writeFile } from "node:fs/promises";
 import { resolve, extname } from "node:path";
 
 const root = process.cwd();
-const files = ["index.html", "styles.css", "pink-theme.css", "desktop.css", "themes.css", "app.js", "enhancements.js", "assets/botanical-corner.svg", "assets/card-back.svg", "assets/icon-192.png", "assets/icon-512.png"];
+const files = ["index.html", "styles.css", "pink-theme.css", "desktop.css", "themes.css", "seasonal.css", "app.js", "enhancements.js", "seasonal.js", "assets/botanical-corner.svg", "assets/card-back.svg", "assets/icon-192.png", "assets/icon-512.png"];
 const type = { ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".svg": "image/svg+xml", ".png": "image/png" };
 const assets = {};
 for (const name of files) {
@@ -17,3 +17,4 @@ const source = (await readFile(resolve(root, "src", "worker.js"), "utf8")).repla
 await mkdir(resolve(root, "dist", "server"), { recursive: true });
 await writeFile(resolve(root, "dist", "server", "index.js"), source);
 console.log(`Worker: ${(Buffer.byteLength(source)/1024).toFixed(1)} KB, ${Object.keys(assets).length} assets`);
+
