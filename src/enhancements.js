@@ -69,3 +69,80 @@ document.addEventListener("click",event=>{
   if(target.dataset.editFile){const record=byId(data.files,target.dataset.editFile);if(record)openForm(record.externalUrl?"link":"file",record)}
 });
 $("#filter-readings").addEventListener("change",renderReadings);
+
+// WhatsApp and two-way access to the client's reading history.
+formTemplates.client=(r)=>`<label>Nome<input name="name" required value="${html(r.name||"")}"></label><label>Contacto<input name="contact" value="${html(r.contact||"")}"></label><label>WhatsApp com indicativo internacional<input name="whatsapp" type="tel" inputmode="tel" placeholder="+351 912 345 678" value="${html(r.whatsapp||"")}"></label><label>Resumo privado<textarea name="summary" rows="4">${html(r.summary||"")}</textarea></label>`;
+function whatsappNumber(client){
+  for(const entry of [client?.whatsapp,client?.contact]){
+    const raw=String(entry||"").trim();
+    if(!/^\+?[\d\s().-]+$/.test(raw))continue;
+    const digits=raw.replace(/\D/g,"").replace(/^00/,"");
+    if(/^[1-9]\d{10,14}$/.test(digits))return digits;
+  }
+  return null;
+}
+function whatsappClient(client,message=""){
+  const phone=whatsappNumber(client);
+  if(!phone){notice("Adicione à ficha do cliente o WhatsApp com indicativo, como +351 ou +55.");return}
+  const url=`https://wa.me/${phone}${message?`?text=${encodeURIComponent(message)}`:""}`;
+  window.open(url,"_blank","noopener,noreferrer");
+}
+const readingTileRender=renderReadings;
+renderReadings=function(){
+  readingTileRender();
+  for(const tile of $("#readings-list").querySelectorAll(".reading-tile")){
+    const id=tile.querySelector("[data-edit-reading]")?.dataset.editReading;
+    if(!id)continue;
+    tile.querySelector(".item-actions").insertAdjacentHTML("beforeend",iconAction("assign-reading",id,"Registrar para cliente","assign")+iconAction("share-reading",id,"Enviar pelo WhatsApp","whatsapp"));
+  }
+};
+const clientDetailRender=renderClients;
+renderClients=function(){
+  clientDetailRender();
+  const client=byId(data.clients,clientId);
+  if(!client)return;
+  $("#client-detail .profile-actions").insertAdjacentHTML("beforeend",iconAction("whatsapp-client",client.id,"Conversar pelo WhatsApp","whatsapp"));
+  const sessions=data.sessions.filter(s=>s.clientId===client.id);
+  $("#client-detail").querySelectorAll(".history-item").forEach((item,index)=>item.querySelector(".row-actions")?.insertAdjacentHTML("beforeend",iconAction("share-session",sessions[index].id,"Enviar leitura pelo WhatsApp","whatsapp")));
+};
+function shareText(record,client){
+  if(record.kind==="history"){
+    const session=record.session;
+    const questions=(session.questions||[]).map(q=>`${q.question}\nCartas: ${(q.cards||[]).join(", ")}`).join("\n\n");
+    return `Olá, ${client.name}! Segue a leitura da sua tiragem “${session.readingName}”.${questions?`\n\n${questions}`:""}${session.taiInterpretation?`\n\nLeitura da Tai:\n${session.taiInterpretation}`:""}\n\nTai Marzell`;
+  }
+  const reading=record.reading;
+  return `Olá, ${client.name}! Veja esta tiragem da Tai Marzell: *${reading.name}*.${reading.description?`\n\n${reading.description}`:""}\n\nValor: ${money(reading.priceCents)}.\nEntrega: ${reading.deliveryType||"a combinar"}.`;
+}
+const originalOpenForm=openForm;
+openForm=function(type,record={}){
+  if(type!=="share"){originalOpenForm(type,record);return}
+  editing={type,record};
+  const selected=record.kind==="history"?record.session.clientId:"";
+  $("#dialog-title").textContent=record.kind==="history"?"Enviar leitura":"Enviar tiragem";
+  $("#editor-form").innerHTML=`<label>Cliente<select name="clientId" required><option value="">Escolha um cliente</option>${clientOptions(selected)}</select></label><label>Mensagem para revisar<textarea name="message" required rows="9"></textarea></label><p class="share-hint">O WhatsApp abrirá com a mensagem pronta. Confira o destinatário e toque em enviar por lá.${record.kind==="catalog"?" Para enviar a imagem, guarde a arte da tiragem e anexe no WhatsApp.":""}</p><button type="submit" class="submit-button">Abrir WhatsApp</button>`;
+  const select=$("#editor-form").elements.clientId;
+  if(record.kind==="history")select.disabled=true;
+  const update=()=>{$("#editor-form").elements.message.value=shareText(record,byId(data.clients,select.value)||{name:"cliente"})};
+  select.addEventListener("change",update);update();
+  $("#form-dialog").showModal();
+};
+$("#editor-form").addEventListener("submit",event=>{
+  if(editing?.type!=="share")return;
+  event.preventDefault();event.stopImmediatePropagation();
+  const form=event.currentTarget,selected=editing.record.kind==="history"?editing.record.session.clientId:form.elements.clientId.value;
+  const client=byId(data.clients,selected);
+  if(!client){notice("Escolha um cliente.");return}
+  if(!whatsappNumber(client)){notice("Este cliente ainda não tem WhatsApp com indicativo. Edite a ficha antes de enviar.");return}
+  whatsappClient(client,form.elements.message.value.trim());
+  $("#form-dialog").close();
+},true);
+document.addEventListener("click",event=>{
+  const target=event.target.closest("[data-whatsapp-client],[data-assign-reading],[data-share-reading],[data-share-session]");
+  if(!target)return;
+  if(target.dataset.whatsappClient){whatsappClient(byId(data.clients,target.dataset.whatsappClient));return}
+  if(target.dataset.assignReading){const reading=byId(data.readings,target.dataset.assignReading);if(reading){clientId=null;openForm("session",{readingId:reading.id,readingName:reading.name,priceCents:reading.priceCents})}return}
+  if(target.dataset.shareReading){const reading=byId(data.readings,target.dataset.shareReading);if(reading)openForm("share",{kind:"catalog",reading});return}
+  if(target.dataset.shareSession){const session=byId(data.sessions,target.dataset.shareSession);if(session)openForm("share",{kind:"history",session})}
+});
+$("#filter-readings").addEventListener("change",renderReadings);
