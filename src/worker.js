@@ -48,7 +48,7 @@ async function execute(bucket,action,input){
   }
   if(action==="save_client"){
     const old=await item(bucket,"clients",input.id);
-    return put(bucket,"clients",{id:old?.id||uid(),name:required(input.name,"Nome",160),contact:clean(input.contact,500),summary:clean(input.summary,8000),createdAt:old?.createdAt||now,updatedAt:now});
+    return put(bucket,"clients",{id:old?.id||uid(),name:required(input.name,"Nome",160),contact:clean(input.contact,500),whatsapp:input.whatsapp===undefined?old?.whatsapp||"":clean(input.whatsapp,40),summary:clean(input.summary,8000),createdAt:old?.createdAt||now,updatedAt:now});
   }
   if(action==="add_session"){
     const old=input.id?await item(bucket,"sessions",input.id):null;
@@ -109,7 +109,7 @@ const tools=[
   tool("list_clients","Procurar clientes antes de alterar a ficha ou guardar um histórico.",{query:txt("Parte do nome; vazio lista todos.")}),
   tool("get_client_history","Ler a ficha, as leituras, as notas e os arquivos de um cliente por ID.",{clientId:txt("ID exato retornado por list_clients.")},["clientId"]),
   tool("save_reading","Criar ou editar uma tiragem; preço em euros. Use o ID existente para editar.",{id:txt("ID existente opcional."),name:txt("Nome."),description:txt("Descrição."),price:{type:"number"},durationMinutes:{type:"integer"},deliveryDays:{type:"integer"},deliveryType:{type:"string",enum:["texto","áudio","vídeo","chamada","presencial"]},categoryId:txt("ID da categoria."),tags:{type:"array",items:{type:"string"}},status:{type:"string",enum:["active","paused","archived"]},imageFileId:txt("ID de imagem guardada no site.")},["name","price"]),
-  tool("save_client","Criar ou editar uma ficha de cliente. Use o ID existente para editar.",{id:txt("ID opcional."),name:txt("Nome."),contact:txt("Contacto."),summary:txt("Resumo privado.")},["name"]),
+  tool("save_client","Criar ou editar uma ficha de cliente. Use o ID existente para editar.",{id:txt("ID opcional."),name:txt("Nome."),contact:txt("Contacto."),whatsapp:txt("Telefone WhatsApp com indicativo internacional, como +351 ou +55."),summary:txt("Resumo privado.")},["name"]),
   tool("register_reading_for_client","Registar ou editar uma tiragem já paga, preservando perguntas, cartas, leitura da Tai e interpretação da IA. Use o ID para editar.",{id:txt("ID existente opcional."),clientId:txt("ID exato do cliente."),readingId:txt("ID da tiragem no catálogo."),readingName:txt("Nome para tiragem avulsa."),price:{type:"number",description:"Valor personalizado em euros; omita para usar o catálogo."},courtesy:{type:"boolean"},performedAt:txt("Data e hora da realização em ISO 8601."),questions:{type:"array",items:{type:"object",properties:{question:{type:"string"},cards:{type:"array",items:{type:"string"}}},required:["question","cards"]}},taiInterpretation:txt("Leitura da Tai."),aiInterpretation:txt("Interpretação da IA."),notes:txt("Observações.")},["clientId"]),
   tool("save_client_note","Criar ou editar nota datada do cliente. Use o ID existente para editar sem alterar a origem.",{id:txt("ID existente opcional."),clientId:txt("ID exato do cliente."),kind:{type:"string",enum:["contexto","preferencia","observacao","acompanhamento"]},title:txt("Título."),body:txt("Conteúdo verificado.")},["clientId","kind","title","body"]),
   tool("save_file","Editar nome, categoria, cliente e endereço de um arquivo ou link existente.",{id:txt("ID do arquivo."),name:txt("Nome."),category:txt("Categoria."),clientId:txt("ID do cliente opcional."),url:txt("URL HTTPS para links.")},["id","name"]),
