@@ -70,6 +70,7 @@ document.addEventListener("click",event=>{
 });
 $("#filter-readings").addEventListener("change",renderReadings);
 
+
 // WhatsApp and two-way access to the client's reading history.
 formTemplates.client=(r)=>`<label>Nome<input name="name" required value="${html(r.name||"")}"></label><label>Contacto<input name="contact" value="${html(r.contact||"")}"></label><label>WhatsApp com indicativo internacional<input name="whatsapp" type="tel" inputmode="tel" placeholder="+351 912 345 678" value="${html(r.whatsapp||"")}"></label><label>Resumo privado<textarea name="summary" rows="4">${html(r.summary||"")}</textarea></label>`;
 function whatsappNumber(client){
@@ -146,3 +147,5 @@ document.addEventListener("click",event=>{
   if(target.dataset.shareSession){const session=byId(data.sessions,target.dataset.shareSession);if(session)openForm("share",{kind:"history",session})}
 });
 $("#filter-readings").addEventListener("change",renderReadings);
+
+
