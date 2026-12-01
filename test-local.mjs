@@ -11,7 +11,10 @@ const call=async(route,body)=>{
 try{
   const initial=await call("/api/snapshot");assert.equal(initial.categories.length,5);
   const reading=(await call("/api/action",{action:"save_reading",input:{name:"Três cartas",price:25}})).result;
-  const client=(await call("/api/action",{action:"save_client",input:{name:"Cliente teste"}})).result;
+  const client=(await call("/api/action",{action:"save_client",input:{name:"Cliente teste",whatsapp:"+351 912 345 678"}})).result;
+  assert.equal(client.whatsapp,"+351 912 345 678");
+  const clientEdited=(await call("/api/action",{action:"save_client",input:{id:client.id,name:"Cliente teste",summary:"Atualizado"}})).result;
+  assert.equal(clientEdited.whatsapp,client.whatsapp);
   const session=(await call("/api/action",{action:"add_session",input:{clientId:client.id,readingId:reading.id,questions:[{question:"Como será?",cards:["A Estrela"]}]}})).result;
   assert.equal(session.priceCents,2500);
   const performedAt="2025-01-24T15:30:00.000Z";
