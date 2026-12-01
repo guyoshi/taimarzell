@@ -1,0 +1,49 @@
+/* Calendar accents are small CSS-only overlays. No animation or image downloads. */
+:root[data-occasion="newyear"]{--fest-bg:#21163f;--fest-surface:#37285c;--fest-deep:#241a41;--fest-light:#4b396d;--fest-accent:#d1a950;--fest-soft:#f4dda6;--fest-line:#8d76ac;--fest-text:#fff6e8}
+:root[data-occasion="love"]{--fest-bg:#721b55;--fest-surface:#8b2b65;--fest-deep:#581443;--fest-light:#a73b74;--fest-accent:#ff8db7;--fest-soft:#ffd4e5;--fest-line:#da8cad;--fest-text:#fff2ec}
+:root[data-occasion="women"]{--fest-bg:#4d266b;--fest-surface:#673982;--fest-deep:#3e1f59;--fest-light:#784a91;--fest-accent:#e9a1d9;--fest-soft:#f9ddf0;--fest-line:#bb90cb;--fest-text:#fff2fa}
+:root[data-occasion="easter"]{--fest-bg:#3b355e;--fest-surface:#514a77;--fest-deep:#302a4f;--fest-light:#655f86;--fest-accent:#f0bbdd;--fest-soft:#ffdeed;--fest-line:#a79abe;--fest-text:#fff8f2}
+:root[data-occasion="birthday"]{--fest-bg:#611147;--fest-surface:#8e2868;--fest-deep:#490f38;--fest-light:#a4367d;--fest-accent:#ffcf74;--fest-soft:#ffeac0;--fest-line:#e4a4b8;--fest-text:#fff4e8}
+:root[data-occasion="halloween"]{--fest-bg:#261534;--fest-surface:#41214d;--fest-deep:#1c1028;--fest-light:#56305d;--fest-accent:#ffa654;--fest-soft:#ffdbad;--fest-line:#976f9d;--fest-text:#fff2df}
+:root[data-occasion="christmas"]{--fest-bg:#182f44;--fest-surface:#28475b;--fest-deep:#132638;--fest-light:#36586b;--fest-accent:#f1c47b;--fest-soft:#ffe9be;--fest-line:#8ba3ad;--fest-text:#fff8ed}
+:root[data-occasion]{background:var(--fest-bg)}
+:root[data-occasion] body{
+ --bg:var(--fest-bg);--surface:var(--fest-surface);--surface-deep:var(--fest-deep);--surface-light:var(--fest-light);
+ --accent:var(--fest-accent);--accent-soft:var(--fest-soft);--mint:var(--fest-soft);--gold:var(--fest-accent);--line:var(--fest-line);--cream:var(--fest-text);
+ background:var(--fest-bg);color:var(--fest-text)
+}
+:root[data-occasion] .site-shell{
+ background:radial-gradient(circle at 50% 0%,color-mix(in srgb,var(--fest-accent) 15%,transparent),transparent 38%),
+ radial-gradient(circle at 10% 70%,color-mix(in srgb,var(--fest-light) 35%,transparent),transparent 45%),var(--fest-bg)
+}
+:root[data-occasion] .metric,:root[data-occasion] :is(.recent-card,.reading-tile,.client-tile,.history-item,.note-item,.file-row,.report-grid>div,.settings-grid>section,.theme-options label,.client-profile,.catalog-card,.library-grid>div,.report-preview){
+ background:linear-gradient(145deg,var(--fest-light),var(--fest-surface) 75%);border-color:var(--fest-line);color:var(--fest-text)
+}
+:root[data-occasion] :is(.bottom-nav,.brand-header,.settings-link,dialog,.toolbar input,.toolbar select,.filter,.icon-action,.profile-actions button){
+ background:var(--fest-deep);border-color:var(--fest-line);color:var(--fest-text)
+}
+:root[data-occasion] :is(.eyebrow,.brand-subtitle,.section-heading button,.recent-date,.subpage>p:not(.eyebrow),.settings-note,.note-item small,.file-row small,.theme-options small){color:var(--fest-text)}
+:root[data-occasion] :is(.action-primary,.small-accent,.wide-action,.submit-button,.nav-item.is-active){background:var(--fest-accent);border-color:var(--fest-soft);color:#24152f}
+:root[data-occasion] :is(.action-primary svg,.nav-item.is-active svg){color:#24152f}
+:root[data-occasion] .nav-item:not(.is-active){color:var(--fest-text)}
+:root[data-occasion] .status{background:var(--fest-soft);color:#24152f}
+:root[data-occasion] .ornament,:root[data-occasion] .recent-card:after{filter:hue-rotate(70deg) saturate(.75)}
+:root[data-occasion] .hosted-login{background:color-mix(in srgb,var(--fest-bg) 94%,transparent)}
+:root[data-occasion] .hosted-login-card{background:var(--fest-deep);border-color:var(--fest-line);color:var(--fest-text)}
+.festive-banner{
+ width:max-content;max-width:calc(100% - 24px);margin:0 auto 24px;padding:10px 24px;border:1px solid var(--fest-soft);border-radius:99px;
+ background:color-mix(in srgb,var(--fest-surface) 85%,transparent);color:var(--fest-text);text-align:center;letter-spacing:.11em;font-size:.85rem;font-weight:650;
+ box-shadow:0 6px 25px #130a2433
+}
+.festive-banner[hidden]{display:none}
+.festive-controls label{display:flex;align-items:center;gap:12px;line-height:1.4;cursor:pointer}
+.festive-controls input{width:22px;height:22px;accent-color:var(--accent);flex:none}
+.festive-controls p{line-height:1.5;opacity:.85}
+.birthday-dialog{width:min(440px,calc(100% - 28px));max-height:calc(100vh - 40px);padding:35px;border:1px solid #ffcf74;border-radius:28px;background:linear-gradient(145deg,#8e2868,#490f38);color:#fff4e8;text-align:center;box-shadow:0 24px 80px #19061b99}
+.birthday-dialog::backdrop{background:#1b071cc9}
+.birthday-dialog .birthday-star{font-size:4rem;color:#ffcf74;line-height:1}
+.birthday-dialog h2{font:400 2.5rem/1.1 Georgia,serif;margin:12px 0}
+.birthday-dialog p:not(.eyebrow){line-height:1.6}
+.birthday-dialog button{margin:18px auto 0;padding:13px 22px;border-radius:14px}
+@media(max-width:520px){.festive-banner{font-size:.72rem;letter-spacing:.05em;padding:9px 13px}.birthday-dialog{padding:27px 22px}}
+
