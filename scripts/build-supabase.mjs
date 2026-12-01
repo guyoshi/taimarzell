@@ -1,7 +1,7 @@
 import {readFile,mkdir,writeFile} from "node:fs/promises";
 import {resolve,extname} from "node:path";
 const root=process.cwd(),base="/functions/v1/tai-marzell";
-const files=["index.html","styles.css","pink-theme.css","desktop.css","themes.css","app.js","enhancements.js","auth-hosted.js","assets/botanical-corner.svg","assets/card-back.svg","assets/icon-192.png","assets/icon-512.png"];
+const files=["index.html","styles.css","pink-theme.css","desktop.css","themes.css","seasonal.css","app.js","enhancements.js","seasonal.js","auth-hosted.js","assets/botanical-corner.svg","assets/card-back.svg","assets/icon-192.png","assets/icon-512.png"];
 const types={".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".svg":"image/svg+xml",".png":"image/png"};
 const assets={};
 for(const name of files){
@@ -31,3 +31,4 @@ const output=worker+"\n"+wrapper;
 await mkdir(resolve(root,"dist"),{recursive:true});
 await writeFile(resolve(root,"dist","supabase-edge.js"),output);
 console.log("Supabase Edge bundle: "+(Buffer.byteLength(output)/1024).toFixed(1)+" KB");
+
