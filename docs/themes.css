@@ -36,3 +36,5 @@
 .file-row>.row-actions{flex:none;display:flex;align-items:center;margin-top:0}
 @media(max-width:520px){.file-row{flex-wrap:wrap}.file-row>.row-actions{width:100%;justify-content:flex-end}}
 @media(max-width:700px){.icon-action{min-width:44px;min-height:44px}.row-actions{justify-content:flex-end}}
+.profile-actions .icon-action{display:inline-grid;place-items:center;min-width:46px;min-height:46px;padding:9px;color:var(--cream)}
+.share-hint{margin:2px 0 0;line-height:1.45;font-size:.92rem;color:var(--pale)}
