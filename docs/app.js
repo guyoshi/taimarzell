@@ -79,7 +79,7 @@ const privatePreviewObserver=new MutationObserver(()=>{
   document.querySelectorAll('img[src*="https://znmdusgcrmmvedmwjraa.supabase.co/functions/v1/tai-marzell/api/file/"]:not([data-private-loaded])').forEach(image=>{
     image.dataset.privateLoaded="1";
     const id=decodeURIComponent(new URL(image.src).pathname.split("/").pop());
-    image.src=location.pathname.startsWith("/taimarzell/")?"/taimarzell/taimarzell/assets/card-back.svg":"/functions/v1/tai-marzell/taimarzell/assets/card-back.svg";
+    image.src="/taimarzell/assets/card-back.svg";
     fileBlobUrl(id).then(url=>{if(image.isConnected){image.src=url;privatePreviewUrls.set(image,url)}else URL.revokeObjectURL(url)}).catch(()=>{});
   });
 });
