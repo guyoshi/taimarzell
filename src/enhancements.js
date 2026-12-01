@@ -68,3 +68,4 @@ document.addEventListener("click",event=>{
   if(target.dataset.editNote){const record=byId(data.notes,target.dataset.editNote);if(record){clientId=record.clientId;openForm("note",record)}}
   if(target.dataset.editFile){const record=byId(data.files,target.dataset.editFile);if(record)openForm(record.externalUrl?"link":"file",record)}
 });
+$("#filter-readings").addEventListener("change",renderReadings);
